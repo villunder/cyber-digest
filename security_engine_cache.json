@@ -3,13 +3,37 @@
   "http_cache": {
     "http://feeds.feedburner.com/krebsonsecurity": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 07:22:29 GMT",
+      "last_modified": "Sun, 29 Nov 2026 04:55:12 GMT",
       "cached_articles": []
     },
     "https://www.bleepingcomputer.com/feed/": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 10:06:10 GMT",
+      "last_modified": "Sun, 29 Nov 2026 06:10:44 GMT",
       "cached_articles": [
+        {
+          "source": "BleepingComputer",
+          "title": "College Board confirms data breach after unauthorized password changes",
+          "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "description": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]...",
+          "date": "2026-11-28T12:45:59-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "BleepingComputer",
+          "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+          "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+          "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]...",
+          "date": "2026-11-28T10:32:49-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "BleepingComputer",
           "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -31,116 +55,6 @@
           "date_unknown": false,
           "iocs": {
             "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-          "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-          "description": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]...",
-          "date": "2026-11-27T12:06:13-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-          "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-          "description": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]...",
-          "date": "2026-11-27T10:09:40-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-          "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-          "description": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]...",
-          "date": "2026-11-27T10:00:10-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-          "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-          "description": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]...",
-          "date": "2026-11-27T09:22:06-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "Microsoft removes WSUS server role in Windows Server 2028",
-          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-          "description": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]...",
-          "date": "2026-11-27T06:18:36-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "Drupal warns of new site takeover flaw exploited in attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-          "description": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]...",
-          "date": "2026-11-27T05:10:15-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "SAP confirms security incident after suspicious GitHub activity",
-          "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-          "description": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]...",
-          "date": "2026-11-27T04:56:36-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-          "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-          "description": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]...",
-          "date": "2026-11-27T04:08:16-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-          "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-          "description": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]...",
-          "date": "2026-11-27T03:06:58-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-99362"
-            ],
             "ips": []
           }
         }
@@ -305,36 +219,11 @@
     "https://www.malwarebytes.com/blog/feed/index.xml": {
       "etag": null,
       "last_modified": null,
-      "cached_articles": [
-        {
-          "source": "Malwarebytes Labs",
-          "title": "Drupal sites are being hijacked, and a follow-up flaw is already under attack",
-          "link": "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
-          "description": "Attackers are exploiting a second critical Drupal flaw. Some sites remained vulnerable even after the first patch....",
-          "date": "2026-11-27T14:53:16+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Malwarebytes Labs",
-          "title": "Malware steals Gmail messages using a fake Google Sheets extension",
-          "link": "https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension",
-          "description": "Remus’s fake Chrome extension can read Gmail after a password change if you sign back in on the infected browser....",
-          "date": "2026-11-27T12:09:14+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        }
-      ]
+      "cached_articles": []
     },
     "https://feeds.feedburner.com/TheHackersNews": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 09:13:11 GMT",
+      "last_modified": "Sun, 29 Nov 2026 06:17:02 GMT",
       "cached_articles": [
         {
           "source": "The Hacker News",
@@ -342,78 +231,6 @@
           "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
           "description": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in resp...",
           "date": "2026-11-28T13:38:11+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-          "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-          "description": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previously undocumented incursion set, detailed by SOCRadar, has ...",
-          "date": "2026-11-27T22:06:11+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-          "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-          "description": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.cod...",
-          "date": "2026-11-27T17:19:34+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-          "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-          "description": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone ...",
-          "date": "2026-11-27T16:02:18+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-          "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-          "description": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.\n\n\"Evidence indicates that malicious files were generated not only when users downloaded the programs direc...",
-          "date": "2026-11-27T14:59:30+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-          "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-          "description": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted critical infrastructure operators, and two of those succeeded, ...",
-          "date": "2026-11-27T11:34:20+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-          "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-          "description": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.\n\n\"I ...",
-          "date": "2026-11-27T11:18:20+05:30",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -458,8 +275,8 @@
       ]
     },
     "https://arstechnica.com/security/feed/": {
-      "etag": "\"685d12e9a8df14415dd5e055bd3bcade\"",
-      "last_modified": "Fri, 27 Nov 2026 21:53:41 GMT",
+      "etag": "\"5f480693c1658a40c29f5340e3654213\"",
+      "last_modified": "Sun, 29 Nov 2026 01:04:53 GMT",
       "cached_articles": []
     },
     "https://censys.com/feed/": {
@@ -473,10 +290,10 @@
       "cached_articles": [
         {
           "source": "Android Police - News",
-          "title": "Pixel users on T-Mobile are losing patience as November's Android 17 update remains missing",
-          "link": "https://www.androidpolice.com/google-pixel-users-losing-patience-t-mobile-november-android-17-update-missing/",
-          "description": "\n                                            Google Pixel users are stuck with an outdated security update\n                                        ...",
-          "date": "2026-11-28T05:25:42+00:00",
+          "title": "DJI Osmo Action 4 drops to $169, its lowest price yet",
+          "link": "https://www.androidpolice.com/nows-the-perfect-time-to-grab-an-dji-osmo-action-4-as-it-drops-to-169/",
+          "description": "\n                                            That's 29% off retail\n                                        ...",
+          "date": "2026-11-28T22:35:39+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -485,10 +302,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "Samsung's Galaxy S25 and S25 Ultra could be banned in the US after a patent ruling",
-          "link": "https://www.androidpolice.com/samsung-galaxy-s25-ultra-could-be-banned-us-over-camera-patent-infringement/",
-          "description": "\n                                            A new complaint targets the Galaxy S26+, Fold 7, and Flip 7\n                                        ...",
-          "date": "2026-11-28T03:14:09+00:00",
+          "title": "I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything",
+          "link": "https://www.androidpolice.com/gemini-manage-my-google-calendar/",
+          "description": "\n                                            My experience using Gemini for scheduling\n                                        ...",
+          "date": "2026-11-28T22:24:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -497,10 +314,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "If you want to give a mini PC a try, this $189 BOSGAME is worth picking up",
-          "link": "https://www.androidpolice.com/give-a-mini-pc-a-try-this-189-bosgame-is-worth-picking-up/",
-          "description": "\n                                            The mini PC to get without the big spend\n                                        ...",
-          "date": "2026-11-28T00:37:08+00:00",
+          "title": "This free offline recorder replaced Google Recorder on all my non-Pixel phones",
+          "link": "https://www.androidpolice.com/google-diplo-offline-recorder-transcribe/",
+          "description": "\n                                            Finally, a worthy Google Recorder alternative for all phones\n                                        ...",
+          "date": "2026-11-28T21:29:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -509,10 +326,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "Grab a 90Hz Android tablet for $89",
-          "link": "https://www.androidpolice.com/this-tcl-89-inch-android-tablet-with-a-90hz-screen-is-a-steal-at-89/",
-          "description": "\n                                            A smart pick for basics\n                                        ...",
-          "date": "2026-11-27T22:07:07+00:00",
+          "title": "Google Messages has these hidden features you're probably missing",
+          "link": "https://www.androidpolice.com/overlooked-useful-google-messages-features/",
+          "description": "\n                                            No, I’m not talking about Gemini here.\n                                        ...",
+          "date": "2026-11-28T21:04:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -521,10 +338,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "I built my own Android Help Center with Gemini Notebook; here's how it went",
-          "link": "https://www.androidpolice.com/i-built-my-own-android-help-center-with-gemini-notebook-heres-how-it-went/",
-          "description": "\n                                            How I created a mini Android encyclopedia\n                                        ...",
-          "date": "2026-11-27T22:05:10+00:00",
+          "title": "Android's Audio Sharing lets two earbuds stream from one phone, but LE Audio bugs hold it back",
+          "link": "https://www.androidpolice.com/androids-audio-sharing-lets-two-earbuds-stream-from-one-phone-but-le-audio-bugs-hold-it-back/",
+          "description": "\n                                            I'm officially done sharing earbuds with my partner, as long as I can get the feature to actually work\n                                        ...",
+          "date": "2026-11-28T20:00:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -533,10 +350,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "ChatGPT is coming for Gemini's biggest advantage on Android",
-          "link": "https://www.androidpolice.com/chatgpt-is-coming-for-gemini-android/",
-          "description": "\n                                            ChatGPT is getting closer to replacing Gemini\n                                        ...",
-          "date": "2026-11-27T21:28:45+00:00",
+          "title": "I am switching from Google Drive to OneDrive on Android just because of this single feature",
+          "link": "https://www.androidpolice.com/switching-from-google-drive-to-onedrive-on-android-just-because-of-this-single-feature/",
+          "description": "\n                                            Microsoft got this one right\n                                        ...",
+          "date": "2026-11-28T19:16:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -545,10 +362,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "Gemini's memory can read like a stalker's diary, so here's what I won't let it keep on me",
-          "link": "https://www.androidpolice.com/gemini-memory-stalker-diary/",
-          "description": "\n                                            Gemini's knew a little too much about me which is quite concerning\n                                        ...",
-          "date": "2026-11-27T21:12:10+00:00",
+          "title": "I checked Google Weather against Breezy Weather for 4 days; here's why I still pick Google",
+          "link": "https://www.androidpolice.com/google-weather-vs-breezy-weather/",
+          "description": "\n                                            I tested two weather apps for four days\n                                        ...",
+          "date": "2026-11-28T19:12:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -557,10 +374,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "I'm trading my Samsung Galaxy S25 Ultra for a Pixel 11 Pro for this single feature",
-          "link": "https://www.androidpolice.com/i-am-switching-from-my-galaxy-s25-ultra-to-pixel-11-pro-just-because-of-single-feature/",
-          "description": "\n                                            One feature made all the difference\n                                        ...",
-          "date": "2026-11-27T21:05:10+00:00",
+          "title": "I used Gemini to find all of my subscriptions and saved over $30 per month",
+          "link": "https://www.androidpolice.com/gemini-susbcriptions-cancel-gmail/",
+          "description": "\n                                            I lost track of all my susbcriptions\n                                        ...",
+          "date": "2026-11-28T19:06:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -569,10 +386,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "A 98-inch 4K smart TV for $800? Best Buy's Black Friday deal is real",
-          "link": "https://www.androidpolice.com/grab-this-98-inch-smart-tv-for-just-800/",
-          "description": "\n                                            It's only for the weekend\n                                        ...",
-          "date": "2026-11-27T20:59:14+00:00",
+          "title": "The Samsung Galaxy Watch 9 lands its first-ever discount for Black Friday",
+          "link": "https://www.androidpolice.com/black-friday-samsung-galaxy-watch-9-deal-cyber-monday-amazon/",
+          "description": "\n                                            I'll take whatever I can get. \n                                        ...",
+          "date": "2026-11-28T18:27:34+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -581,10 +398,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "KDE Connect made my PC and MacBook feel like a Googlebook with my Android phone",
-          "link": "https://www.androidpolice.com/kde-connect-googlebook-pc-macbook/",
-          "description": "\n                                            I wanted the Googlebook experience on my current hardware\n                                        ...",
-          "date": "2026-11-27T20:00:10+00:00",
+          "title": "I tried all of BlackBerry's Android apps; only two were worth keeping",
+          "link": "https://www.androidpolice.com/blackberry-android-apps-hub-notes-tasks-features/",
+          "description": "\n                                            BlackBerry continues supporting its Android apps. Another surprise: Two of its Android apps are worth using today.\n                                        ...",
+          "date": "2026-11-28T16:56:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -710,15 +527,15 @@
       ]
     },
     "https://hackaday.com/feed/": {
-      "etag": "\"19187265b8efc94fcd7c79a066908815\"",
-      "last_modified": "Sat, 28 Nov 2026 09:00:18 GMT",
+      "etag": "\"7f570ec2ea5dbe388abac6a609656d7b\"",
+      "last_modified": "Sun, 29 Nov 2026 06:00:10 GMT",
       "cached_articles": [
         {
           "source": "Hackaday",
-          "title": "Who Resurrected the Electric Car?",
-          "link": "https://hackaday.com/2026/11/28/who-resurrected-the-electric-car/",
-          "description": "There are a few cars that serve as touchstones of the state-of-the-art, even if they weren’t necessarily a commercial success. Some only survive as memories, but a restored EV1 has …read more...",
-          "date": "2026-11-28T09:00:04+00:00",
+          "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+          "link": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
+          "description": "Some days you want to break out KiCAD and go an an epic journey of hardware hacking. Other days, you look at the myriad dev kits on the market, and …read more...",
+          "date": "2026-11-29T06:00:01+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -727,10 +544,10 @@
         },
         {
           "source": "Hackaday",
-          "title": "Repurposing Lava Lamps To Cook Dinner",
-          "link": "https://hackaday.com/2026/11/27/repurposing-lava-lamps-to-cook-dinner/",
-          "description": "Should you cook anything with a lava lamp? Probably not. Can you? Well, [Nate Scovill] seemed to think he could, and he set out to demonstrate just that. From the …read more...",
-          "date": "2026-11-28T06:00:39+00:00",
+          "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+          "link": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
+          "description": "[Martin Woodward] provides a step-by-step tutorial on getting a functional coding AI model running on a Raspberry Pi 5 equipped with an official AI accelerator add-on. This setup involves no …read more...",
+          "date": "2026-11-29T03:00:34+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -739,10 +556,10 @@
         },
         {
           "source": "Hackaday",
-          "title": "A Detailed Breakdown of the 2021 Texas Power Crisis",
-          "link": "https://hackaday.com/2026/11/27/a-detailed-breakdown-of-the-2021-texas-power-crisis/",
-          "description": "Although the Texas grid operator managed to prevent a full-blown collapse of the electrical grid in February 2021, they only managed to do so after exhausting every measure at their …read more...",
-          "date": "2026-11-28T03:00:46+00:00",
+          "title": "Exploring the Nuts and Bolts of Pinball Machines",
+          "link": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
+          "description": "If you predate the video game craze, you might remember annoying your parents by spending money on pinball machines. These days, you can play on a computer if you like. …read more...",
+          "date": "2026-11-29T00:00:06+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -751,10 +568,10 @@
         },
         {
           "source": "Hackaday",
-          "title": "ESP32 Remote Access Done Light",
-          "link": "https://hackaday.com/2026/11/27/esp32-remote-access-done-light/",
-          "description": "The team behind Pinscope had a problem. They needed an ESP32 to stay securely connected to a server, but they didn’t have enough spare RAM on the chip to do …read more...",
-          "date": "2026-11-28T00:00:09+00:00",
+          "title": "FARTing Packets Over the Mountains with LinHT SDR",
+          "link": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+          "description": "Sometimes, you just have to play Quake over a handheld Linux software-defined radio — the LinHT, in the case of [Vlastimil Slinták]. That SDR isn’t set up for WiFi, so …read more...",
+          "date": "2026-11-28T21:00:51+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -763,10 +580,10 @@
         },
         {
           "source": "Hackaday",
-          "title": "How to Make a Nixie Tube",
-          "link": "https://hackaday.com/2026/11/27/how-to-make-a-nixie-tube/",
-          "description": "Recently [polymatt] had a poke at one of the all-time favorites in the retro community, by making his own Nixie tube. Over the course of two weeks he tried to …read more...",
-          "date": "2026-11-27T21:00:20+00:00",
+          "title": "Solid-State Thruster has High Hopes and No Moving Parts",
+          "link": "https://hackaday.com/2026/11/28/solid-state-thruster-has-high-hopes-and-no-moving-parts/",
+          "description": "Ionic thrusters use high voltage to move air, creating thrust without any moving parts. [Plasma Channel] has been on a mission to make an ionic thruster effective enough to enable …read more...",
+          "date": "2026-11-28T18:00:32+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -775,10 +592,10 @@
         },
         {
           "source": "Hackaday",
-          "title": "PS3 Boomerang Controller Concept Flies Back Into Your Hands",
-          "link": "https://hackaday.com/2026/11/27/ps3-boomerang-controller-concept-flies-back-into-your-hands/",
-          "description": "Think back long ago, to the halcyon days of 2005 — those of you who were alive and cognizant in those days, that is — specifically to E3 that year. …read more...",
-          "date": "2026-11-27T19:30:15+00:00",
+          "title": "Happy Hacksgiving!*",
+          "link": "https://hackaday.com/2026/11/28/happy-hacksgiving/",
+          "description": "It’s that time of year again where we count our blessings, and it’s absolutely the case that the global Hackaday community is one of them for me. How amazing is …read more...",
+          "date": "2026-11-28T15:00:52+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -787,10 +604,10 @@
         },
         {
           "source": "Hackaday",
-          "title": "Hackaday Podcast Episode 396: Robot Hands, The Inner Life of Mechanical Watches, and the Truth about 3D Scanning",
-          "link": "https://hackaday.com/2026/11/27/hackaday-podcast-episode-396-robot-hands-the-inner-life-of-mechanical-watches-and-the-truth-about-3d-scanning/",
-          "description": "Hackaday Editors Elliot Williams and Al Williams met to review the week in Hackaday. It was a week for hands, in more ways than one, along with a voice assistant …read more...",
-          "date": "2026-11-27T17:00:05+00:00",
+          "title": "Robot Jellyfish Swims On Solar Power",
+          "link": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
+          "description": "Jellyfish are fun, gloopy creatures that have a unique swimming style very much of their own. [Robert Skinner] has managed to emulate the vibes of these unique creatures with a …read more...",
+          "date": "2026-11-28T12:00:55+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -810,9 +627,129 @@
       "cached_articles": []
     },
     "https://www.androidauthority.com/feed/": {
-      "etag": "W/\"a3ffeca2f43daf34db7f6357b237ef03\"",
-      "last_modified": "Sat, 28 Nov 2026 05:55:41 GMT",
+      "etag": "W/\"61cc0834972c2fef1984a2f866d1585e\"",
+      "last_modified": "Sat, 28 Nov 2026 16:43:25 GMT",
       "cached_articles": [
+        {
+          "source": "Android Authority",
+          "title": "Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon",
+          "link": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
+          "description": "The unlocked Galaxy S26 Ultra with 512GB of storage is down to $1,149.99, with its 200MP camera, S Pen, and Privacy Display....",
+          "date": "2026-11-28T16:43:25+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Save $420 on the Roomba Plus 415X Combo for Black Friday",
+          "link": "https://www.androidauthority.com/irobot-roomba-plus-415x-combo-deal-3740958/",
+          "description": "iRobot's vacuum and mop with an AutoWash dock is 53% off, its lowest price yet on Amazon....",
+          "date": "2026-11-28T15:33:43+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Nebula P1 projector with detachable speakers gets $250 markdown",
+          "link": "https://www.androidauthority.com/soundcore-nebula-p1-black-friday-deal-3740618/",
+          "description": "The Nebula P1 drops to $549, its lowest price yet, with two wireless speakers you can place around the room....",
+          "date": "2026-11-28T13:21:21+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Lenovo’s Idea Tab Pro Gen 2 bundle gets a $200 discount",
+          "link": "https://www.androidauthority.com/lenovo-idea-tab-pro-gen-2-deal-black-friday-3741043/",
+          "description": "Lenovo's 13-inch Idea Tab Pro Gen 2 with a pen and folio case included is down to $369.99, which is 35% off....",
+          "date": "2026-11-28T13:04:37+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Save $800 on Sony’s BRAVIA Theater Trio home theater system at an all-time low",
+          "link": "https://www.androidauthority.com/sony-bravia-theater-trio-deal-3740575/",
+          "description": "Sony's three-piece BRAVIA Theater Trio is 36% off on Amazon, marking its lowest price, with Dolby Atmos and DTS:X....",
+          "date": "2026-11-28T12:32:42+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro",
+          "link": "https://www.androidauthority.com/iphone-18-pro-settings-for-android-users-3738127/",
+          "description": "An Apple with a Pixel complex....",
+          "date": "2026-11-28T12:00:20+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Anker Prime 300W power bank gets $100 off for Black Friday",
+          "link": "https://www.androidauthority.com/anker-prime-power-bank-26250mah-deal-3740572/",
+          "description": "Anker's 26,250mAh Prime power bank with charging base drops to a record-low $229.99, $30 below our last deal....",
+          "date": "2026-11-28T11:37:28+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "TCL’s 55-inch QM7L Mini-LED TV drops to a record-low $697.99",
+          "link": "https://www.androidauthority.com/tcl-55-inch-qm7l-deal-3740955/",
+          "description": "Save $502 on TCL's 55-inch SQD-Mini LED TV with 144Hz gaming, Dolby Vision IQ, and Google TV....",
+          "date": "2026-11-28T11:36:43+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "XREAL AURA review: Is Android XR really worth it?",
+          "link": "https://www.androidauthority.com/xreal-aura-review-3739471/",
+          "description": "The XREAL AURA is easily the best Android XR system you can buy today — if you actually need Android XR....",
+          "date": "2026-11-28T11:30:42+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "I finally switched from Google Authenticator to Ente Auth, and I wish I’d done it sooner",
+          "link": "https://www.androidauthority.com/google-authenticator-vs-ente-auth-3738681/",
+          "description": "A free service doesn't have to come with compromises. ...",
+          "date": "2026-11-28T11:00:48+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Android Authority",
           "title": "AYANEO’s latest KONKR Pocket Advance color nails that classic translucent GBA look",
@@ -1436,96 +1373,12 @@
             "cves": [],
             "ips": []
           }
-        },
-        {
-          "source": "Android Authority",
-          "title": "ANBERNIC’s next Snapdragon-powered Game Boy-like handheld comes with active cooling",
-          "link": "https://www.androidauthority.com/anbernic-rg-47g1-teased-snapdragon-120hz-3740662/",
-          "description": "A more affordable RG 477V? One can hope....",
-          "date": "2026-11-27T04:24:40+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Android Authority",
-          "title": "Motorola’s 2027 Pantone Color of the Year phone could come in this shade",
-          "link": "https://www.androidauthority.com/motorola-pantone-color-of-the-year-2027-leak-3740670/",
-          "description": "Pantone's Color of the Year 2027 just leaked, giving us a clue about Motorola's next special-edition shade....",
-          "date": "2026-11-27T04:11:16+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Android Authority",
-          "title": "Android just had one of its worst quarters, and Apple is benefiting",
-          "link": "https://www.androidauthority.com/android-global-sales-share-q3-2026-counterpoint-3740661/",
-          "description": "Android just recorded its lowest-ever share for a third quarter, with Apple's iOS bucking the trend....",
-          "date": "2026-11-27T03:41:19+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Android Authority",
-          "title": "OnePlus reveals ColorOS 17 plans for native apps, paid AI features, and more",
-          "link": "https://www.androidauthority.com/oneplus-coloros-17-ama-native-apps-ai-features-3740647/",
-          "description": "More native apps are coming, but some AI features will cost you....",
-          "date": "2026-11-26T21:54:46+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Android Authority",
-          "title": "Samsung is bringing Galaxy Watch 9 health features to older Galaxy Watches",
-          "link": "https://www.androidauthority.com/galaxy-watch-9-health-features-older-watches-3740608/",
-          "description": "Even Galaxy Watch 4 owners aren't being left behind....",
-          "date": "2026-11-26T20:39:41+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Android Authority",
-          "title": "XGIMI Vibe One battery-powered projector hits a record low under $200",
-          "link": "https://www.androidauthority.com/xgimi-vibe-one-deal-3740619/",
-          "description": "XGIMI's portable Vibe One projector is 24% off on Amazon, with Google TV, official Netflix, and a built-in battery....",
-          "date": "2026-11-26T19:42:26+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Android Authority",
-          "title": "Pixel users report broken always-on display in Android Auto after November update",
-          "link": "https://www.androidauthority.com/pixel-android-auto-aod-bug-3740588/",
-          "description": "Even the newest Pixel phones aren't spared....",
-          "date": "2026-11-26T18:55:33+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
         }
       ]
     },
     "https://isc.sans.edu/rssfeed.xml": {
-      "etag": "\"1a14-661535d557a47\"",
-      "last_modified": "Sat, 28 Nov 2026 10:08:56 GMT",
+      "etag": "\"1a14-6616444a44781\"",
+      "last_modified": "Sun, 29 Nov 2026 06:18:56 GMT",
       "cached_articles": []
     },
     "https://blog.talosintelligence.com/rss/": {
@@ -1602,8 +1455,116 @@
     },
     "https://www.phoronix.com/rss.php": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 10:07:05 GMT",
+      "last_modified": "Sun, 29 Nov 2026 06:17:22 GMT",
       "cached_articles": [
+        {
+          "source": "Phoronix",
+          "title": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
+          "link": "https://www.phoronix.com/news/SquashFS-AI-Patches",
+          "description": "No area of the Linux kernel is immune these days from seeing bug reports and patches driven by AI/LLMs. One of the latest areas seeing a lot of patches flowing out has been the SquashFS read-only file-system code......",
+          "date": "2026-11-28T16:35:02-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
+          "link": "https://www.phoronix.com/news/FreeBSD-15.2-RC1",
+          "description": "If all goes well the FreeBSD 15.2 stable release should be out on 8 December while today marks the last planned test release......",
+          "date": "2026-11-28T15:14:04-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+          "link": "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video",
+          "description": "The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old......",
+          "date": "2026-11-28T14:11:01-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Armbian Now Offering \"Agentic Desktop\" Version With Hyprland",
+          "link": "https://www.phoronix.com/news/Armbian-Agentic-Desktop",
+          "description": "Armbian, the Linux distribution based on Debian and known for working with a wide variety of ARM single board computers, is the latest distro joining the \"agentic desktop\" space. Armbian Hyprland was announced today as its new agentic desktop variant......",
+          "date": "2026-11-28T10:44:06-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Wine-Staging 11.23 Released With Fix For Steam",
+          "link": "https://www.phoronix.com/news/Wine-Staging-11.23",
+          "description": "Building off yesterday's release of Wine 11.23 is now Wine-Staging 11.23 with a total of 272 patches over the upstream codebase......",
+          "date": "2026-11-28T08:20:58-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg",
+          "link": "https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution",
+          "description": "Intel contributed a new video filter to the upstream FFmpeg library for supporting oneVPL AI Super Resolution for video upscaling on modern Intel graphics hardware......",
+          "date": "2026-11-28T06:35:39-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "AI & Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS",
+          "link": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
+          "description": "While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for Linux that's recently begun working in read-only capacity thanks to reverse engine...",
+          "date": "2026-11-28T06:20:34-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays",
+          "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
+          "description": "Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9......",
+          "date": "2026-11-28T05:54:07-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Reminder: Black Friday Deal & The Unfortunate Ad Network Situation This Year",
+          "link": "https://www.phoronix.com/news/Black-Friday-Week-2026",
+          "description": "To all Phoronix readers a happy holidays. Just a friendly reminder about the ongoing \"Black Friday\" special at Phoronix to help support the site after a particularly struggling year while continuing to provide daily Linux hardware reviews and open-source news......",
+          "date": "2026-11-27T21:00:00-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Phoronix",
           "title": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
@@ -1634,114 +1595,6 @@
           "link": "https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0",
           "description": "Merged today to Mesa Git is a brand new Gallium3D driver: Earthqaic......",
           "date": "2026-11-27T15:21:00-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Linux Dropping Last Of The 1980's VersaModular Eurocard \"VME\" vme_user Code Over AI/LLM Noise",
-          "link": "https://www.phoronix.com/news/Linux-Drops-VME-Bus-User",
-          "description": "The Linux kernel is removing more old driver code due to AI/LLMs generating more noise over this unused, obsolete code within the source tree. Following various old ISA and PCMCIA code removed, ham radio, ISDN, and other old network code, the latest vintage artifact set to be stripped out of the Lin...",
-          "date": "2026-11-27T10:50:44-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Linux Mint 27 Beta Released With New Apps, Full Wayland Support",
-          "link": "https://www.phoronix.com/news/Linux-Mint-27-Beta",
-          "description": "Ahead of the official release expected around Christmas, the beta of Linux Mint 27 was announced today for testing......",
-          "date": "2026-11-27T10:37:29-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "systemd 263-rc1 Ships Initial Rust Code, Experimental Pseudo TTY Broker & Manifest",
-          "link": "https://www.phoronix.com/news/systemd-263-rc1",
-          "description": "Systemd 263-rc1 was just tagged in gearing up for this next major release. Systemd 263 brings initial support for using the Rust programming language for creating new Rust programs. Plus systemd 263 ships with a new pseudo TTY broker service, a manifest tool, a new keyring service and much more......",
-          "date": "2026-11-27T06:42:12-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Intel's Vulkan Linux Driver Now Enables Efficient 64-bit Mode \"e64\" By Default",
-          "link": "https://www.phoronix.com/news/Intel-Efficient-64-bit-e64-ANV",
-          "description": "Debuting with the upcoming Intel Nova Lake P processors with their Xe3P integrated graphics is a new efficient 64-bit addressing mode \"e64\". This efficient 64-bit addressing mode for the future Intel GPUs provides native 64-bit shader memory addressing as a replacement to the 32-bit offset mode used...",
-          "date": "2026-11-27T06:26:10-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "ZenSMU Provides A Rust CLI/TUI & GUI For AMD Ryzen Monitoring/Tweaking",
-          "link": "https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI",
-          "description": "In the absence of any official AMD Ryzen Master utility for Linux to extensively monitor your Ryzen processor and overclocking/tweaking the CPU, there are a few unofficial, open-source utilities out there that aim for a similar intent. One of the new ones is ZenSMU that provides both a CLI/TUI inter...",
-          "date": "2026-11-27T06:05:00-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Intel Compute Runtime 26.44.40734.8 Had OpenCL 3.1 But Reverted, More Performance",
-          "link": "https://www.phoronix.com/news/Intel-Compute-26.44.40734.8",
-          "description": "Intel on Thursday released their Compute Runtime 26.44.40734.8 release as the latest feature update to this open-source GPU compute stack used on Linux and Windows......",
-          "date": "2026-11-27T05:52:29-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Reminder: Black Friday Deal & The Unfortunate Ad Network Situation This Year",
-          "link": "https://www.phoronix.com/news/Black-Friday-Week-2026",
-          "description": "To all Phoronix readers a happy holidays. Just a friendly reminder about the ongoing \"Black Friday\" special at Phoronix to help support the site after a particularly struggling year while continuing to provide daily Linux hardware reviews and open-source news......",
-          "date": "2026-11-27T05:44:00-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Initial AMD RDNA5 Support To Appear In Linux 7.5",
-          "link": "https://www.phoronix.com/news/AMD-RDNA5-Linux-7.5-Initial",
-          "description": "Earlier this month the initial AMD GFX13 / GC 13 IP patches were posted for that next-generation graphics IP block expected to be for the RDNA5 graphics processors. With coincidental timing, that initial RDNA5 graphics driver enablement work is now on track for landing in the Linux 7.5 kernel......",
-          "date": "2026-11-26T20:55:30-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Omarchy 4.6-RC1 Released With More Local AI Integration, Its Own File Manager",
-          "link": "https://www.phoronix.com/news/Omarchy-4.6-Released",
-          "description": "The Arch Linux based Omarchy distribution that continues seeing the backing of notable industry players is out with a new release. Omarchy 4.6 continues the project's quest of being a very AI forward Linux distribution and continuing to evolve more from its original Arch Linux and Hyprland customiza...",
-          "date": "2026-11-26T20:33:14-05:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -1781,13 +1634,13 @@
       ]
     },
     "https://www.php.net/news.rss": {
-      "etag": "\"4205f-661184aa4a6bb\"",
-      "last_modified": "Wed, 25 Nov 2026 11:40:19 GMT",
+      "etag": "\"4205f-66149e2438a82\"",
+      "last_modified": "Fri, 27 Nov 2026 22:50:16 GMT",
       "cached_articles": []
     },
     "https://developer.joomla.org/security-centre.feed?type=rss": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 10:10:55 GMT",
+      "last_modified": "Sun, 29 Nov 2026 06:20:50 GMT",
       "cached_articles": [
         {
           "source": "Joomla Security Announcements",
@@ -2149,35 +2002,10 @@
     "https://www.theregister.com/security/headlines.atom": {
       "etag": null,
       "last_modified": null,
-      "cached_articles": [
-        {
-          "source": "The Register - Security",
-          "title": "British social security system techies yank services offline following 'cyber incident'",
-          "link": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
-          "description": " Pensioners assured their funds will arrive as normal  ...",
-          "date": "2026-11-27T11:01:00+01:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Register - Security",
-          "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
-          "link": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-          "description": " India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data ...",
-          "date": "2026-11-27T02:19:31+01:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        }
-      ]
+      "cached_articles": []
     },
     "https://spectrum.ieee.org/rss/fulltext": {
-      "etag": "\"e3e985995e4b678b2991f8980391182d\"",
+      "etag": "\"31b189ffbf7eea74ae0a3091659c45cd\"",
       "last_modified": "Fri, 27 Nov 2026 14:01:57 GMT",
       "cached_articles": [
         {
@@ -2186,18 +2014,6 @@
           "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
           "description": "\nWhen Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job.At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the bes...",
           "date": "2026-11-27T14:00:01+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "IEEE Spectrum",
-          "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
-          "link": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-          "description": "\nOn 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell ...",
-          "date": "2026-11-26T14:00:02+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -2212,19 +2028,247 @@
       "cached_articles": []
     },
     "https://www.crowdstrike.com/blog/feed/": {
-      "etag": "\"14aa-661522728695f-gzip\"",
-      "last_modified": "Sat, 28 Nov 2026 08:42:12 GMT",
+      "etag": "\"14aa-66160d4992e80-gzip\"",
+      "last_modified": "Sun, 29 Nov 2026 02:12:51 GMT",
       "cached_articles": []
     },
     "https://blog.rapid7.com/rss/": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 09:51:06 GMT",
+      "last_modified": "Sun, 29 Nov 2026 03:17:33 GMT",
       "cached_articles": []
     },
     "https://www.tomshardware.com/feeds/all": {
       "etag": null,
       "last_modified": null,
       "cached_articles": [
+        {
+          "source": "Tom's Hardware",
+          "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
+          "link": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
+          "description": "\n                             Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99 \n                                                                                                            ...",
+          "date": "2026-11-28T21:18:30+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
+          "link": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
+          "description": "\n                             The 2TB MSI Spatium M560 NVMe SSD at $279.99 might just be the best value in PCIe 5.0 storage right now, and at $160 off, it's a deal that's unlikely to stick around for long. \n                                                                                             ...",
+          "date": "2026-11-28T19:03:35+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+          "link": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+          "description": "\n                             The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders, but it might take just a bit longer before we can feel relief. \n                                                                                                        ...",
+          "date": "2026-11-28T17:20:55+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Get a 34-inch 180Hz Samsung ultrawide gaming monitor at an all-time low $179 for Cyber Monday — Odyssey G5 hits a historic low",
+          "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-a-34-inch-180hz-samsung-ultrawide-gaming-monitor-at-an-all-time-low-usd179-for-cyber-monday-odyssey-g5-hits-a-historic-low",
+          "description": "\n                             Ditch that old, boring monitor for a big-screen experience and add Samsung's Odyssey G55H to your setup at 36% off. Jason and Lucia will thank you. \n                                                                                                            ...",
+          "date": "2026-11-28T17:02:14+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+          "description": "\n                             Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls. \n                                                                               ...",
+          "date": "2026-11-28T15:22:32+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
+          "link": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+          "description": "\n                             The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a 'watermark for humans' who regularly appear in video recordings. \n                                                                                                            ...",
+          "date": "2026-11-28T14:30:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet",
+          "link": "https://www.tomshardware.com/pc-components/we-built-the-best-all-around-diy-pc-we-could-from-cyber-monday-deals-and-its-pretty-sweet-get-core-ultra-7-270k-plus-cpu-power-and-rx-9070-xt-gaming-prowess-for-less-than-usd2500-this-black-friday-weekend",
+          "description": "\n                             PC parts are more expensive than ever, but we dug through the best Cyber Monday deals around to build the best bang-for-the-buck PC we could in 2026 — and it's pretty sweet. \n                                                                                               ...",
+          "date": "2026-11-28T14:09:23+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+          "description": "\n                             Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards \n                                                                                                            ...",
+          "date": "2026-11-28T14:00:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Save $400 on this RTX 5070 Ti gaming laptop",
+          "link": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
+          "description": "\n                             You'll get 20% off on this RTX 5070 Ti gaming laptop from Newegg if you act quickly. \n                                                                                                            ...",
+          "date": "2026-11-28T13:39:27+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
+          "link": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+          "description": "\n                             The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027. \n                                                                                                      ...",
+          "date": "2026-11-28T13:00:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can",
+          "link": "https://www.tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year",
+          "description": "\n                             The Samsung 9100 Pro 2TB SSD is half price this Black Friday weekend. \n                                                                                                            ...",
+          "date": "2026-11-28T12:59:37+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "This itch.io game has you stealing RAM as RAM Altman",
+          "link": "https://www.tomshardware.com/video-games/pc-gaming/this-itch-io-game-has-you-stealing-ram-as-ram-altman-dodge-cars-outrun-unionized-gnomes-and-sneak-ram-grabs-into-a-terms-of-service-agreement",
+          "description": "\n                             The RAM Altman meme has been turned into a game where you can steal RAM from households to \"increase quarterly numbers.\" \n                                                                                                            ...",
+          "date": "2026-11-28T12:30:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Boost your storage while this 6TB WD My Passport external hard drive is $90 off and its lowest price in months",
+          "link": "https://www.tomshardware.com/pc-components/boost-your-storage-while-this-6tb-wd-my-passport-external-hard-drive-is-usd90-off-just-4-cents-per-gb-2-25-inch-drive-now-usd239",
+          "description": "\n                             This is a great chance to pick up a 6TB WD My Passport external drive for just $239.99 and add tons of fast, portable storage to your computer for years to come. \n                                                                                                           ...",
+          "date": "2026-11-28T12:15:55+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+          "description": "\n                             An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster. \n                                                                  ...",
+          "date": "2026-11-28T12:00:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Makita power tool battery pack adapter tested as portable laptop power solution",
+          "link": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
+          "description": "\n                             Leading power tool firm Makita has released an adapter for its battery packs, allowing them to be used for charging phones, tablets, and even laptops. A Japanese PC magazine has tested its laptop companion prowess. \n                                                      ...",
+          "date": "2026-11-28T11:30:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "This nifty $35 dual hard drive dock can support up to 64TB of storage for your PC",
+          "link": "https://www.tomshardware.com/pc-components/this-nifty-usd35-dual-hard-drive-dock-can-support-up-to-64tb-of-storage-for-your-pc-clone-duplicate-and-connect-2-5-inch-and-3-5-inch-ssds-and-hdds-with-ease",
+          "description": "\n                             Pick up this dual-bay docking station and hook up two 3.5-inch or 2.5-inch drives simultaneously. It even has a built-in offline duplicator and cloning function. \n                                                                                                           ...",
+          "date": "2026-11-28T11:16:34+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Hair dye that turns your head into a brain-computer interface",
+          "link": "https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery",
+          "description": "\n                             eHAIR is claimed to transform hair 'from a barrier into a functional bioelectronic interface.' \n                                                                                                            ...",
+          "date": "2026-11-28T11:00:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299",
+          "link": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
+          "description": "\n                             Both prebuilt gaming PCs come with Nvidia's RTX 5060 Ti 8GB graphics, 1TB of storage, RGB cooling, and an Intel AI software bundle, while also including a holiday bundle with two PC games. \n                                                                                ...",
+          "date": "2026-11-28T10:45:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Corsair's Xeneon Edge PC touchscreen is $50 off in all colors",
+          "link": "https://www.tomshardware.com/pc-components/corsairs-xeneon-edge-pc-touchscreen-is-usd50-off-in-all-colors-tiny-14-5-inch-under-monitor-display-is-just-usd200",
+          "description": "\n                             Corsair's 14.5-inch touchscreen is $50 off in all five colors for Black Friday. \n                                                                                                            ...",
+          "date": "2026-11-28T10:30:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Tom's Hardware",
           "title": "Onkyo's incredible Creator Series desktop PC speakers are almost 50% off — great sound and plenty of connections",
@@ -2239,9 +2283,9 @@
         },
         {
           "source": "Tom's Hardware",
-          "title": "Best Black Friday 2026 3D Printer deals live",
+          "title": "Best Cyber Monday 2026 3D Printer deals live",
           "link": "https://www.tomshardware.com/live/news/best-black-friday-3d-printer-deals-day-two",
-          "description": "\n                             The best Black Friday 3D printer deals that you can still buy this weekend. \n                                                                                                            ...",
+          "description": "\n                             The best Cyber Monday 3D printer deals that you can still buy this weekend. \n                                                                                                            ...",
           "date": "2026-11-28T08:22:48+00:00",
           "date_unknown": false,
           "iocs": {
@@ -2251,9 +2295,9 @@
         },
         {
           "source": "Tom's Hardware",
-          "title": "Best Black Friday Gaming laptop deals live",
+          "title": "Best Cyber Monday Gaming laptop deals live",
           "link": "https://www.tomshardware.com/live/news/best-black-friday-gaming-laptop-deals-day-two",
-          "description": "\n                             The best Black Friday gaming laptops still live this weekend. \n                                                                                                            ...",
+          "description": "\n                             The best Cyber Monday gaming laptops still live this weekend. \n                                                                                                            ...",
           "date": "2026-11-28T08:01:57+00:00",
           "date_unknown": false,
           "iocs": {
@@ -2263,9 +2307,9 @@
         },
         {
           "source": "Tom's Hardware",
-          "title": "Best Black Friday Gaming PC Deals live",
+          "title": "Best Cyber Monday Gaming PC Deals live",
           "link": "https://www.tomshardware.com/live/news/black-friday-gaming-pc-deals-2026-day-two",
-          "description": "\n                             All the best Black Friday gaming PC deals you can still buy this weekend. \n                                                                                                            ...",
+          "description": "\n                             All the best Cyber Monday gaming PC deals you can still buy this weekend. \n                                                                                                            ...",
           "date": "2026-11-28T07:42:15+00:00",
           "date_unknown": false,
           "iocs": {
@@ -2275,9 +2319,9 @@
         },
         {
           "source": "Tom's Hardware",
-          "title": "Best Black Friday 2026 tech deals live",
+          "title": "Best Cyber Monday 2026 tech deals live",
           "link": "https://www.tomshardware.com/live/news/black-friday-2026-day-four",
-          "description": "\n                             All the best Black Friday deals for tech and PC hardware you can still buy this weekend. \n                                                                                                            ...",
+          "description": "\n                             All the best Cyber Monday deals for tech and PC hardware you can still buy this weekend. \n                                                                                                            ...",
           "date": "2026-11-28T07:20:57+00:00",
           "date_unknown": false,
           "iocs": {
@@ -2419,9 +2463,9 @@
         },
         {
           "source": "Tom's Hardware",
-          "title": "Best Black Friday deals on tools for building PCs",
+          "title": "Best Cyber Monday deals on tools for building PCs",
           "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/best-pc-building-tool-deals-screwdrivers-blowers",
-          "description": "\n                             We've scoured the internet and found the best Black Friday deals on tools. \n                                                                                                            ...",
+          "description": "\n                             We've scoured the internet and found the best Cyber Monday deals on tools. \n                                                                                                            ...",
           "date": "2026-11-27T18:48:17+00:00",
           "date_unknown": false,
           "iocs": {
@@ -2440,374 +2484,13 @@
             "cves": [],
             "ips": []
           }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Get 38% off an RTX 5070-powered HP Omen 35L gaming desktop sporting an Intel Core Ultra 7 CPU and 32GB of DDR5",
-          "link": "https://www.tomshardware.com/desktops/gaming-pcs/get-a-staggering-usd1-400-off-an-rtx-5070-powered-hp-omen-35l-gaming-desktop-sporting-an-intel-core-ultra-7-cpu-and-32gb-of-ddr5-at-38-percent-discount-this-performant-mid-tower-prebuilt-pc-packs-a-punch",
-          "description": "\n                             TKTK \n                                                                                                            ...",
-          "date": "2026-11-27T18:20:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Tons of motherboards are on sale right now, some over 40% off – we sorted through them for you and picked out a few of the best deals",
-          "link": "https://www.tomshardware.com/pc-components/tons-of-motherboards-are-on-sale-right-now-some-over-40-percent-off-we-sorted-through-them-for-you-and-picked-out-a-few-of-the-best-deals",
-          "description": "\n                             We collated all of the motherboards down to these few which offer the some of the best combinations of hardware and cost during Black Friday \n                                                                                                            ...",
-          "date": "2026-11-27T18:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "iBuyPower’s Black Friday offers net you $650 off powerful RTX 5080 prebuilt PC",
-          "link": "https://www.tomshardware.com/desktops/gaming-pcs/ibuypowers-black-friday-offers-net-you-usd650-off-powerful-rtx-5080-prebuilt-pc-stackable-offer-code-can-net-you-a-bargain-bundle-with-a-free-monitor-and-peripherals",
-          "description": "\n                             Prebuilt PC extraordinaires iBuyPower is having a huge Black Friday sale across a whole range of products, including a powerful bundle on an all-AMD Ryzen 9 7800X3D  / RX 9070 XT build, which will also net you free bundled extras, including a set of Asus peripherals and...",
-          "date": "2026-11-27T17:30:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "The HyperX Omen Max 16 laptop with a RTX 5090 and a Core i9 Ultra can be yours for amazing $1,200 off",
-          "link": "https://www.tomshardware.com/laptops/gaming-laptops/the-hyperx-omen-max-16-gaming-laptop-with-a-rtx-5090-and-a-core-i9-ultra-can-be-yours-for-an-amazing-usd1-200-off-highest-end-gear-for-26-percent-off-less-than-a-comparable-desktop-pc",
-          "description": "\n                             The HyperX Omen Max 16 laptop with a RTX 5090 and a Core i9 Ultra can be yours for just $3,799 — highest-end gear for less price than a comparable desktop \n                                                                                                            ...",
-          "date": "2026-11-27T17:20:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "China’s AI hardware push is moving beyond GPUs to the PCBs underneath them — Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes",
-          "link": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
-          "description": "\n                             AI hardware bottlenecks are expanding beyond GPUs to the PCBs underneath them. As AI servers like Rubin Ultra push PCB layers toward 78 layers using denser laminates, drill bits are wearing out 10 times faster than normal, while high-speed signalling stretches the deman...",
-          "date": "2026-11-27T17:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Best Black Friday gaming monitor deals 2026",
-          "link": "https://www.tomshardware.com/monitors/gaming-monitors/best-gaming-monitor-deals-oled",
-          "description": "\n                             Save big with one of these great Black Friday monitor deals. We’re hard at work updating this list with the best deals across all your favorite big tech retailers. \n                                                                                                         ...",
-          "date": "2026-11-27T16:59:53+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "This $619 PowerColor Radeon RX 9070 GRE is the cheapest around this Black Friday",
-          "link": "https://www.tomshardware.com/pc-components/gpus/this-usd619-powercolor-radeon-rx-9070-gre-is-the-cheapest-around-this-black-friday-grab-a-great-1080p-or-1440p-gaming-upgrade-for-a-great-price",
-          "description": "\n                             PowerColor's Radeon RX 9070 GRE is just $619 at Amazon this Black Friday — a rare midrange gaming GPU deal in today's tough market. \n                                                                                                            ...",
-          "date": "2026-11-27T16:41:32+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "These are the best Black Friday gaming mouse deals we've found so far",
-          "link": "https://www.tomshardware.com/peripherals/gaming-mice/these-are-the-best-black-friday-gaming-mouse-deals-weve-found-so-far-even-the-newer-generations-are-on-sale",
-          "description": "\n                             We've rounded up the best Black Friday deals on gaming mice for every type of gamer — whether you're looking for ultra-lightweight, tons of buttons, or even modular mice, we've got you covered. \n                                                                           ...",
-          "date": "2026-11-27T16:40:42+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "These are the best gaming laptop deals we've found this Black Friday to suit all budgets",
-          "link": "https://www.tomshardware.com/laptops/gaming-laptops/these-are-the-best-gaming-laptop-deals-weve-found-this-black-friday-to-suit-all-budgets-save-up-to-usd1-200-off-a-range-of-portable-powerhouses",
-          "description": "\n                             Looking to grab yourself a gaming laptop this Black Friday? These are the best deals that we've found so far, and you can net up to $1200 off MSRP on a range of systems across all reasonable budgets. \n                                                                     ...",
-          "date": "2026-11-27T16:12:07+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Grab a new Secretlab gaming chair or desk to upgrade your setup in its Black Friday sale with up to $537 off",
-          "link": "https://www.tomshardware.com/peripherals/gaming-chairs/grab-a-new-secretlab-gaming-chair-or-desk-to-upgrade-your-setup-in-its-black-friday-sale-with-up-to-usd537-off-individual-discounts-and-big-bundle-deals-mean-you-can-score-huge-savings-on-top-models-including-the-titan-evo-and-magnus-pro",
-          "description": "\n                             Grab a new gaming chair or desk in this Secretlab Black Friday sale. \n                                                                                                            ...",
-          "date": "2026-11-27T16:02:59+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "This clever $11 external PC power switch lets you boot your rig without reaching under your desk",
-          "link": "https://www.tomshardware.com/pc-components/this-clever-usd11-external-pc-power-switch-lets-you-boot-your-rig-without-reaching-under-your-desk-this-must-buy-upgrade-for-your-desk-has-rgb-mechanical-keys-and-a-two-meter-cable-a-perfect-gift-for-a-techie",
-          "description": "\n                             This $11 desk gadget means you don't have to bend down to turn your PC on or off. It's a must-buy option for anyone with a gaming PC under their desk. \n                                                                                                            ...",
-          "date": "2026-11-27T15:43:07+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Best motherboard deals 2026",
-          "link": "https://www.tomshardware.com/pc-components/motherboards/best-motherboard-deals-amd-intel",
-          "description": "\n                             Here are the best Black Friday motherboard deals available right now. We're constantly updating this list with the best deals across all your favorite retailers. \n                                                                                                           ...",
-          "date": "2026-11-27T15:42:24+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Upgrade to Wi-Fi 7 with these stellar savings",
-          "link": "https://www.tomshardware.com/networking/routers/upgrade-to-wi-fi-7-with-these-stellar-deals-tp-link-and-netgear-wi-fi-7-routers-get-big-black-friday-discounts",
-          "description": "\n                             Black Friday means that it's now a great time to get a new Wi-Fi 7 router. \n                                                                                                            ...",
-          "date": "2026-11-27T15:15:08+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Beijing’s AI ambitions are under threat as models may fall behind by up to nine months versus competitors — Chinese AI labs are under heavy fire from export controls, maturing chip stacks and a distillation crackdown",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown",
-          "description": "\n                             This week, several reports have detailed how closing GPU rental loopholes across Asia may have had an impact on the development of Chinese AI models. \n                                                                                                            ...",
-          "date": "2026-11-27T15:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "The ultimate Black Friday 3D printer gift guide",
-          "link": "https://www.tomshardware.com/3d-printing/the-ultimate-black-friday-3d-printer-gift-guide-bargains-from-bambu-lab-prusa-research-and-elegoo-plus-usd199-kid-friendly-printers",
-          "description": "\n                             We’ve got our sights set on Black Friday sales, and the bargains for some of the best 3D printers are hot! \n                                                                                                            ...",
-          "date": "2026-11-27T14:41:55+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Best Black Friday SSD deals 2026",
-          "link": "https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026",
-          "description": "\n                             We've rounded up the best Black Friday SSD deals to help you expand your PC's storage without breaking the bank. \n                                                                                                            ...",
-          "date": "2026-11-27T13:35:12+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "The Swiss Army knife of USB docking DVD drives is on sale, also available with a built-in M.2 SSD slot or SATA hard drive dock",
-          "link": "https://www.tomshardware.com/desktops/pc-building/the-swiss-army-knife-of-dvd-drives-is-back-on-sale-usb-docking-hybrid-also-available-with-a-built-in-m-2-ssd-slot-or-sata-hard-drive-dock-usd28-for-the-dvd-writer-and-hub-usd37-gets-an-added-sata-dock-or-pay-usd39-for-the-m-2-version",
-          "description": "\n                             Portable DVD writers with flash media reading, M.2, and SATA drive docking abilities are great Black Friday Deals with 20% off every model. \n                                                                                                            ...",
-          "date": "2026-11-27T13:02:56+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "TSMC gives a sneap peak at AI Design Kit: Agentic AI with foundry expertise",
-          "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise",
-          "description": "\n                             TSMC brings agentic AI to chip design as A14 design rule count hits 3.6X that of N5 while customers demand 33% shorter development cycle. \n                                                                                                            ...",
-          "date": "2026-11-27T13:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Handy TP-Link 5-port gigabit ethernet switch returns to all-time low of $8 at Amazon — perfect for homelabbers, office setups and IoT networking",
-          "link": "https://www.tomshardware.com/networking/network-switches/handy-tp-link-5-port-gigabit-ethernet-switch-returns-to-all-time-low-of-usd8-at-amazon-perfect-for-homelabbers-office-setups-and-iot-networking",
-          "description": "\n                             The TP-Link LS1005G Lightwave 5-port unmanaged Ethernet switch is back down to its lowest-ever price at just $7.99 on Amazon as a part of their Black Friday sale. At over 53% off, an unmanaged switch buys you freedom and, crucially, more Ethernet ports to play around wi...",
-          "date": "2026-11-27T12:47:52+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "AMD and Winbond vulnerabilities let attackers brute-force BitLocker PINs on millions of PCs",
-          "link": "https://www.tomshardware.com/tech-industry/cyber-security/amd-and-winbond-vulnerabilities-let-attackers-brute-force-bitlocker-pins-on-millions-of-pcs-cracking-a-six-digit-pin-drops-from-19-years-to-20-days",
-          "description": "\n                             AMD and Winbond vulnerabilities let hacks let malfeasants guess Bitlocker PINs on millions of machines — brute-forcing a six-digit PIN takes 20 days instead of 19 years, at most. \n                                                                                          ...",
-          "date": "2026-11-27T12:30:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Hoto’s incredible 25-piece electric screwdriver kit for PC builders and DIYers crashes to all-time low price",
-          "link": "https://www.tomshardware.com/desktops/pc-building/hotos-incredible-25-piece-electric-screwdriver-kit-for-pc-builders-and-diyers-crashes-to-all-time-low-price-equip-yourself-with-the-essential-cordless-kit-for-less-than-usd30",
-          "description": "\n                             Hoto's magnetic electronic screwdriver kit is on sale at Amazon for less than $30, its lowest price ever, with 43% off in this slobberknocker of a deal. \n                                                                                                            ...",
-          "date": "2026-11-27T12:09:49+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Kioxia's 3rd-gen XL-Flash hits Optane-class 3-microsecond read latency with 70% higher density",
-          "link": "https://www.tomshardware.com/pc-components/ssds/kioxias-3rd-gen-xl-flash-hits-optane-class-3-microsecond-read-latency-with-70-percent-higher-density-samples-march-2027-ahead-of-18-million-iops-gp2-ssds",
-          "description": "\n                             Kioxia showed an XL-Flash Generation 3 prototype at KIOXIA Forum in Tokyo and named the upcoming GP2 SSD as its first product. \n                                                                                                            ...",
-          "date": "2026-11-27T12:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Nvidia agrees to $290 million settlement over 2018 crypto mining GPU sales",
-          "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-agrees-to-usd290-million-settlement-over-2018-crypto-mining-gpu-sales-ends-eight-year-investor-lawsuit-without-admitting-wrongdoing",
-          "description": "\n                             Nvidia agrees to pay $290 million settlement for class action allegedly misleading investors that much of gaming GPU sales were actually driven by cryptocurrency mining demand. \n                                                                                            ...",
-          "date": "2026-11-27T11:30:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn",
-          "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
-          "description": "\n                             After pausing the approval of new data center building permits in August, Texas has now reversed the decision and has once again begun approving applications as builders rush to get the go-ahead before Democratic governor Gina Hinojosa's January arrival. \n              ...",
-          "date": "2026-11-27T11:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "20TB WD Elements external HDD is at its lowest price this year",
-          "link": "https://www.tomshardware.com/pc-components/external-hdds/20tb-wd-elements-external-hdd-is-at-its-lowest-price-this-year-usd549-storage-drive-is-2-75-cents-per-gb",
-          "description": "\n                             WD's 20TB storage drive is at its lowest price this year at $549, just 2.75 cents per gigabyte on Amazon. \n                                                                                                            ...",
-          "date": "2026-11-27T10:51:06+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Activists enter third day of hunger strike outside Anthropic's San Francisco HQ over recursive AI self-improvement",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next",
-          "description": "\n                             Anti-RSI activists go into third day of hunger strike at Anthropic offices — acceleration of AI development creates growing concerns \n                                                                                                            ...",
-          "date": "2026-11-27T10:30:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Ukrainian 11th-grader builds AI-powered, GPS-free drone autopilot to beat frontline jamming",
-          "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
-          "description": "\n                             Yaroslav Sheiko's innovation allows drones to fly accurately even if they don't have a GPS signal or encounter GPS jamming. \n                                                                                                            ...",
-          "date": "2026-11-27T10:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Save a huge $1,020 on a 240Hz OLED gaming laptop from Lenovo with an RTX 5070 Ti, now just $1,999",
-          "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-a-huge-usd1-020-on-a-240hz-oled-gaming-laptop-from-lenovo-with-an-rtx-5070-ti-now-just-usd1-999-portable-legion-5i-rig-features-an-18-core-intel-cpu-and-a-1tb-ssd",
-          "description": "\n                             Grab a 16-inch OLED gaming laptop with an RTX 5070 Ti from Lenovo for just $1,999.99 right now. \n                                                                                                            ...",
-          "date": "2026-11-27T08:49:57+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
         }
       ]
     },
     "https://www.darkreading.com/rss.xml": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 10:10:55 GMT",
-      "cached_articles": [
-        {
-          "source": "Dark Reading",
-          "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-          "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-          "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments....",
-          "date": "2026-11-27T15:27:20+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Dark Reading",
-          "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-          "description": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems....",
-          "date": "2026-11-27T14:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        }
-      ]
+      "last_modified": "Sun, 29 Nov 2026 06:20:50 GMT",
+      "cached_articles": []
     },
     "https://kb.cert.org/vuls/atomfeed/": {
       "etag": null,
@@ -2834,7 +2517,7 @@
     },
     "https://aws.amazon.com/security/security-bulletins/feed/": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 09:25:06 GMT",
+      "last_modified": "Sun, 29 Nov 2026 05:25:05 GMT",
       "cached_articles": [
         {
           "source": "AWS Security Bulletins",
@@ -2959,56 +2642,7 @@
     "https://therecord.media/feed": {
       "etag": null,
       "last_modified": null,
-      "cached_articles": [
-        {
-          "source": "The Record (Recorded Future News)",
-          "title": "Japan’s education ministry discloses breach of government procurement system",
-          "link": "https://therecord.media/japan-education-ministry-cyberattack",
-          "description": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.\n...",
-          "date": "2026-11-27T14:15:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Record (Recorded Future News)",
-          "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-          "link": "https://therecord.media/sap-germany-cyberattack-github",
-          "description": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code....",
-          "date": "2026-11-27T13:15:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Record (Recorded Future News)",
-          "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-          "link": "https://therecord.media/france-afp-hit-by-cyberattack",
-          "description": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide....",
-          "date": "2026-11-27T00:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Record (Recorded Future News)",
-          "title": "British government takes services offline following ‘cyber incident’",
-          "link": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-          "description": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution....",
-          "date": "2026-11-27T00:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        }
-      ]
+      "cached_articles": []
     },
     "https://blog.cloudflare.com/tag/security/rss/": {
       "etag": null,
@@ -3022,7 +2656,7 @@
     },
     "https://community.joomla.org/blogs.feed?type=rss": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 10:10:55 GMT",
+      "last_modified": "Sun, 29 Nov 2026 06:20:50 GMT",
       "cached_articles": []
     },
     "https://www.hackread.com/feed/": {
@@ -3105,7 +2739,7 @@
     },
     "https://health-isac.org/feed/": {
       "etag": null,
-      "last_modified": "Fri, 27 Nov 2026 10:23:13 GMT",
+      "last_modified": "Sat, 28 Nov 2026 10:23:36 GMT",
       "cached_articles": [
         {
           "source": "Health-ISAC",
@@ -3166,30 +2800,6 @@
             "cves": [],
             "ips": []
           }
-        },
-        {
-          "source": "Health-ISAC",
-          "title": "Score It, Prove It, Clear It: Medical Device Security in the Enforcement Era",
-          "link": "https://health-isac.org/score-it-prove-it-clear-it-medical-device-security-in-the-enforcement-era/",
-          "description": "Save/watch the recording of Medcrypt’s webinar featuring Seth Carmody and Axel Wirth on FDA cybersecurity enforcement and what drives cleared vs. refused submissions. Key takeaways highlighted in the invite: FDA cybersecurity scrutiny: nearly half of deficiencies are now cybersecurity-relate Impleme...",
-          "date": "2026-11-20T19:43:45+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Health-ISAC",
-          "title": "Health-ISAC Hacking Healthcare 11-19-2026",
-          "link": "https://health-isac.org/health-isac-hacking-healthcare-11-19-2026/",
-          "description": "This week, Health-ISAC®‘s Hacking Healthcare® examines newly announced health sector cybersecurity projects in the US and EU. Join us as we breakdown where each of these developments came from, what they are intended to do, and how the two different approaches compare. As a reminder, this is the pub...",
-          "date": "2026-11-20T19:35:19+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
         }
       ]
     },
@@ -3210,7 +2820,7 @@
     },
     "https://chromereleases.googleblog.com/feeds/posts/default": {
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 00:04:05 GMT",
+      "last_modified": "Sun, 29 Nov 2026 00:01:39 GMT",
       "cached_articles": [
         {
           "source": "Chrome Releases",
@@ -3736,66 +3346,6 @@
       "cached_articles": [
         {
           "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-106125 (CVSS 9.8) The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and includ",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125",
-          "description": "The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the 'callback' parameter of the sneeit_compact_menu_mega_content AJAX action. The handler sneeit_compact_menu_mega_content_callback() is registered on the wp_ajax_nopriv_ hook a...",
-          "date": "2026-11-27T02:16:43.460000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-106125"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-115867 (CVSS 9.8) The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Arbitrary File",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115867",
-          "description": "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.5.5 via the copy_files function. This is due to missing file extension validation in the copy_files function, which accepts attacker-controlle...",
-          "date": "2026-11-27T02:16:43.770000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-115867"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-137706 (CVSS 9.9) Smart Portal developed by Direk Tech has a Missing Authorization vulnerability. Authenticated remote attackers",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706",
-          "description": "Smart Portal developed by Direk Tech has a Missing Authorization vulnerability. Authenticated remote attackers can add a specified account to the Active Directory Domain Admins group, thereby obtaining domain administrator privileges....",
-          "date": "2026-11-27T03:17:04.263000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-137706"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-137964 (CVSS 9.8) ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow,",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137964",
-          "description": "ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow, which interpolates the pull request title directly into a shell run block. Attackers can submit a pull request against a release branch with shell metacharacters in its title that, once merg...",
-          "date": "2026-11-27T16:18:09.053000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-137964"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
           "title": "NVD critical vulnerability: CVE-2026-138003 (CVSS 9.0) A weakness has been identified in TRENDnet TEW-751DR 1.03B01. This impacts the function FUN_0040ed90 of the fi",
           "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138003",
           "description": "A weakness has been identified in TRENDnet TEW-751DR 1.03B01. This impacts the function FUN_0040ed90 of the file wfadev.cgi of the component UPnP/WFA. This manipulation of the argument SOAPAction causes stack-based buffer overflow. The attack is possible to be carried out remotely. A high degree of ...",
@@ -3823,12 +3373,121 @@
             "ips": []
           },
           "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-138005 (CVSS 10.0) A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gen",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005",
+          "description": "A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulation of the argument uri results in os command injection. It is possible...",
+          "date": "2026-11-28T10:17:00.010000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-138005"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-138082 (CVSS 10.0) A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082",
+          "description": "A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command injection. The attack can be executed remotely. The exploit has been disclosed to...",
+          "date": "2026-11-28T21:17:06.570000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-138082"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-138090 (CVSS 10.0) A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090",
+          "description": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly disclo...",
+          "date": "2026-11-28T23:16:57.713000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-138090"
+            ],
+            "ips": [
+              "15.03.06.48"
+            ]
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-138091 (CVSS 10.0) A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091",
+          "description": "A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/telnet of the component Web UI. The manipulation leads to missing authentication. The attack is possible to be carried out remotely. The exploit is publicly available and might be use...",
+          "date": "2026-11-28T23:16:57.900000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-138091"
+            ],
+            "ips": [
+              "15.03.06.48"
+            ]
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-138102 (CVSS 9.9) A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code o",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102",
+          "description": "A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagnostic Handler. The manipulation of the argument I leads to os command injection. It is possible to initiate the attack remotely. The exploit ...",
+          "date": "2026-11-29T02:18:08.273000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-138102"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-138165 (CVSS 10.0) A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165",
+          "description": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has been published and ...",
+          "date": "2026-11-29T05:18:07.430000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-138165"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-138199 (CVSS 9.9) A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /et",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199",
+          "description": "A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack may be performed from remote. The exploit ha...",
+          "date": "2026-11-29T06:17:52.367000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-138199"
+            ],
+            "ips": []
+          },
+          "no_push": true
         }
       ]
     },
     "https://9to5google.com/category/security/feed/": {
-      "etag": "\"597ed2f5acaa62bfaf049b6fe0380400\"",
-      "last_modified": "Fri, 27 Nov 2026 22:05:01 GMT",
+      "etag": "\"054c3674361adbd1fd5db1341e0f6c40\"",
+      "last_modified": "Sun, 29 Nov 2026 00:06:33 GMT",
       "cached_articles": []
     },
     "https://securelist.com/feed/": {
@@ -5386,7 +5045,7 @@
     }
   },
   "feed_health": {
-    "updated": "2026-11-28T10:11:02.504111+00:00",
+    "updated": "2026-11-29T06:20:52.019078+00:00",
     "ok": 59,
     "total": 60,
     "failed": {
@@ -5394,7 +5053,6 @@
     }
   },
   "notified": {
-    "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/": "2026-11-21T12:21:25.531968+00:00",
     "https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-since-september/5311547": "2026-11-23T04:41:08.754702+00:00",
     "https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-in-september/5311547": "2026-11-23T04:51:05.042885+00:00",
     "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/": "2026-11-23T07:51:08.474658+00:00",
@@ -5538,8 +5196,10 @@
     "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": "2026-11-27T17:21:12.523285+00:00",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-120705": "2026-11-27T18:11:15.109335+00:00",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-129243": "2026-11-27T18:11:15.109335+00:00",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716": "2026-11-27T18:11:15.109335+00:00"
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716": "2026-11-27T18:11:15.109335+00:00",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-138005": "2026-11-28T10:21:05.352010+00:00",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-138199": "2026-11-29T06:20:52.100006+00:00"
   },
   "notified_seeded": true,
-  "last_email_date": "2026-11-28"
+  "last_email_date": "2026-11-29"
 }
