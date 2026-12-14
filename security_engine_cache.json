@@ -3,55 +3,93 @@
   "http_cache": {
     "http://feeds.feedburner.com/krebsonsecurity": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 10:16:10 GMT",
+      "last_modified": "Mon, 14 Dec 2026 07:44:03 GMT",
       "cached_articles": []
     },
     "https://www.bleepingcomputer.com/feed/": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 11:54:54 GMT",
+      "last_modified": "Mon, 14 Dec 2026 07:57:16 GMT",
       "cached_articles": [
         {
           "source": "BleepingComputer",
-          "title": "EVE Online data breach exposes players' real-world identities",
-          "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-          "description": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]...",
-          "date": "2026-12-12T12:50:56-05:00",
+          "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+          "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+          "description": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]...",
+          "date": "2026-12-13T10:26:13-05:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-          "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-          "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]...",
-          "date": "2026-12-12T10:16:54-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "BleepingComputer",
-          "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-          "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-          "description": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]...",
-          "date": "2026-12-12T09:10:19-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
+            "ips": [
+              "1.1.1.1"
+            ]
           }
         }
       ]
     },
     "https://www.helpnetsecurity.com/feed/": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 10:12:54 GMT",
+      "last_modified": "Mon, 14 Dec 2026 07:28:39 GMT",
       "cached_articles": [
+        {
+          "source": "Help Net Security",
+          "title": "AiSOC: Open-source AI security operations center",
+          "link": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+          "description": "AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it a...",
+          "date": "2026-12-14T07:00:23+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Help Net Security",
+          "title": "Digital identity bribery is possible with EU wallet credentials, researchers show",
+          "link": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
+          "description": "Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks ...",
+          "date": "2026-12-14T06:30:18+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Help Net Security",
+          "title": "Job seekers hesitate to ask the questions that could protect them from scams",
+          "link": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
+          "description": "Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job Search Guide. The FBI’s Internet Crime Complaint Center (IC3), which collects reports of online fraud, received employment sc...",
+          "date": "2026-12-14T06:00:07+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Help Net Security",
+          "title": "Product showcase: Trustd Mobile monitors network risks and device security",
+          "link": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
+          "description": "Trustd Mobile Security is an iOS security app that combines device security checks, Wi-Fi threat detection, and malicious website blocking. It is available for personal and business use. Getting started When I opened the app, Trustd asked whether I was connecting to an organization. Business users c...",
+          "date": "2026-12-14T05:30:41+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Help Net Security",
+          "title": "Healthcare’s median ransom payment hits $1.5 million",
+          "link": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+          "description": "Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos’s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders whose organizations had e...",
+          "date": "2026-12-14T05:00:12+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Help Net Security",
           "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
@@ -91,7 +129,7 @@
     },
     "https://feeds.feedburner.com/TheHackersNews": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 11:25:56 GMT",
+      "last_modified": "Mon, 14 Dec 2026 07:36:08 GMT",
       "cached_articles": [
         {
           "source": "The Hacker News",
@@ -99,54 +137,6 @@
           "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
           "description": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as Storm...",
           "date": "2026-12-13T11:44:43+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-          "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-          "description": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the d...",
-          "date": "2026-12-12T17:18:35+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-          "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-          "description": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported un...",
-          "date": "2026-12-12T16:23:27+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-          "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-          "description": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers'...",
-          "date": "2026-12-12T15:40:06+05:30",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-          "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-          "description": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's beh...",
-          "date": "2026-12-12T15:14:28+05:30",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -161,153 +151,15 @@
       "cached_articles": []
     },
     "https://www.csoonline.com/feed/": {
-      "etag": "\"373eb498a486202749920c1598e1d1af\"",
-      "last_modified": "Fri, 11 Dec 2026 15:34:50 GMT",
+      "etag": "\"c450807eec8df65a633a21c3f4dd24e0\"",
+      "last_modified": "Mon, 14 Dec 2026 06:53:44 GMT",
       "cached_articles": [
         {
           "source": "CSO Online",
-          "title": "Microsoft rushes out-of-band fix for another IIS flaw, just days after NemesIIS",
-          "link": "https://www.csoonline.com/article/4259799/microsoft-rushes-out-of-bound-fix-for-another-iis-flaw-just-days-after-nemesiis.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nMicrosoft has released an out-of-band security update to address a remotely exploitable vulnerability in Internet Information Services (IIS), warning that attackers are already exploiting the flaw to execute code on vulnerable servers.\n\n\n\n“Because this vulnerability has been p...",
-          "date": "2026-12-11T12:30:12+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them",
-          "link": "https://www.csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nA growing mismatch between vulnerability disclosure programs and cybercrime laws is creating new risks for enterprises, security researchers and regulators worldwide.\n\n\n\nThe issue came into focus in August after a disagreement between India’s Computer Emergency Response Team (...",
-          "date": "2026-12-11T11:54:49+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls",
-          "link": "https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nPalo Alto Networks is warning customers of a high-severity flaw in its PAN-OS software that attackers have already exploited to cause denial-of-service conditions on its firewall services.\n\n\n\nTracked as CVE-2026-0342, the vulnerability carries a CVSS score of 8.3 and stems fro...",
-          "date": "2026-12-11T11:21:09+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-0342"
-            ],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
-          "link": "https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nUnpatched vulnerabilities in orjson, a Python JSON library, could let attackers execute arbitrary code and forge administrator-level JSON Web Tokens, researchers at Trail of Bits and OpenAI warned in a joint disclosure on Thursday.\n\n\n\n“We consider these vulnerabilities to be a...",
-          "date": "2026-12-11T10:39:54+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "Embedding MCP into identity and access management",
-          "link": "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nMost enterprises have spent a decade modernizing identity. They moved to cloud identity providers, adopted SSO and MFA, deployed identity governance and put privileged access behind a vault. Yet the daily experience of IAM has barely changed.\n\n\n\nUsers still hunt through catalo...",
-          "date": "2026-12-11T09:02:40+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat",
-          "link": "https://www.csoonline.com/article/4259511/ciscos-medium-severity-email-gateway-flaws-combine-into-a-critical-root-access-threat.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nDefenders patching based on CVSS score may want to rethink their strategy and look beyond what any one weakness could enable on its own.\n\n\n\nA new email gateway flaw disclosed by Cisco is a strong indicator of this: CVE-2026-131530 is the result of a chain of weaknesses that, i...",
-          "date": "2026-12-11T02:05:23+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-131530"
-            ],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work",
-          "link": "https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nWhile exploring the aftermath of what appears to have been an OpenAI experiment, a security firm discovered, after analyzing information found on an agentic message board, some of the techniques that agents used to break out of their sandbox.\n\n\n\nThe details in the report prese...",
-          "date": "2026-12-11T01:24:25+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "GitHub single git push RCE flaw offers lessons for software development",
-          "link": "https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nA remote code execution flaw on GitHub announced earlier this year made it possible to execute code on GitHub’s backend with a crafted git push.\n\n\n\nDuring a Black Hat Europe talk this week Wiz researcher Sagi Tzadik detailed the novel journey Wiz took to discover the flaw, exp...",
-          "date": "2026-12-10T21:51:07+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack",
-          "link": "https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nFortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or commands via a crafted HTTP or HTTPS request.\n\n\n\nTracked as CVE-2026-147577, the improper authentication v...",
-          "date": "2026-12-10T21:05:07+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-147577"
-            ],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
-          "link": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nF5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in the wild.\n\n\n\nThe vulnerabilities affect F5’s BIG-IP Access Policy Manager (APM) and its AI Guardrails...",
-          "date": "2026-12-10T12:20:07+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "AI coding agents undo post-quantum protections while trying to improve security",
-          "link": "https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nAI coding agents are introducing quantum-vulnerable cryptography into new applications and, in some cases, removing post-quantum protections already enabled by default, according to research by OX Security, raising questions about cryptographic choices in AI-assisted software ...",
-          "date": "2026-12-10T11:50:40+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "CSO Online",
-          "title": "CISOs can’t afford to wait for AI to become risk-free",
-          "link": "https://www.csoonline.com/article/4258573/cisos-cant-afford-to-wait-for-ai-to-become-risk-free.html",
-          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nFor many chief information security officers (CISOs), artificial intelligence presents an uncomfortable dilemma. Move too quickly, and you risk introducing technologies you don’t fully understand into critical business operations. Move too slowly, and you risk falling behind.\n...",
-          "date": "2026-12-10T09:03:19+00:00",
+          "title": "ING Bank offers lessons in tailoring AI to security operations",
+          "link": "https://www.csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html",
+          "description": "\n\t\t\n\t\t\t\t\t  \n\t\t\t\t\t\t\n\n\n\n\nA senior security manager at ING Bank took to the stage at Black Hat Europe to offer lessons on the benefits and limitations of implementing AI for security operations in a large, regulated environment.\n\n\n\nAmong ING Bank’s uses include applying AI-driven security analytics to ...",
+          "date": "2026-12-14T06:15:36+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -317,41 +169,14 @@
       ]
     },
     "https://arstechnica.com/security/feed/": {
-      "etag": "\"7c4d7345ce3a80c8b761a23354be2cbf\"",
-      "last_modified": "Sat, 12 Dec 2026 12:11:14 GMT",
+      "etag": "\"acc891e7226bdc9907ea6cfac72e8aa0\"",
+      "last_modified": "Sun, 13 Dec 2026 12:05:14 GMT",
       "cached_articles": []
     },
     "https://censys.com/feed/": {
-      "etag": "W/\"f13af591ae20ff0fc6f445a04a7821aa\"",
-      "last_modified": "Sat, 12 Dec 2026 05:09:54 GMT",
-      "cached_articles": [
-        {
-          "source": "Censys Research",
-          "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
-          "link": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
-          "description": "Executive Summary Introduction On July 28, 2026, IT services for the state of Minnesota released a statement disclosing a “coordinated cyberattack” on over 30 Minnesota water systems during July 26 and 27. Over the following days, additional U.S. states including Michigan, Georgia, and Wisconsin dis...",
-          "date": "2026-12-11T18:16:02+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Censys Research",
-          "title": "NemesIIS (CVE-2026-142748): Technical Analysis",
-          "link": "https://censys.com/blog/nemesiis-cve-2026-142748-technical-analysis/",
-          "description": "Censys dashboard on NemesIIS exposure: nemesiis.censys.com Executive Summary Introduction On December 8, 2026, Microsoft patched CVE-2026-142748, a critical (CVSS 9.8) pre-authentication code injection vulnerability in classic ASP.NET on .NET Framework. Searchlight Cyber, which found the flaw and re...",
-          "date": "2026-12-10T19:01:58+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-142748"
-            ],
-            "ips": []
-          }
-        }
-      ]
+      "etag": "W/\"2a8880510303aed9d3df073e15804960\"",
+      "last_modified": "Sun, 13 Dec 2026 23:12:27 GMT",
+      "cached_articles": []
     },
     "https://www.androidpolice.com/feed/": {
       "etag": null,
@@ -359,10 +184,10 @@
       "cached_articles": [
         {
           "source": "Android Police - News",
-          "title": "Vela Maps is my de-Googled navigation alternative that doesn't feel like a compromise",
-          "link": "https://www.androidpolice.com/vela-maps-google-alternative/",
-          "description": "\n                                            It's Google Maps without Google Maps\n                                        ...",
-          "date": "2026-12-13T11:30:10+00:00",
+          "title": "Meta outage takes down WhatsApp, Instagram, and Facebook worldwide",
+          "link": "https://www.androidpolice.com/meta-outage-takes-down-whatsapp-instagram-facebook-worldwide/",
+          "description": "\n                                            Nope, you're not alone\n                                        ...",
+          "date": "2026-12-14T05:51:52+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -371,10 +196,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "The Google Search app will soon get tabs and advanced search capabilities",
-          "link": "https://www.androidpolice.com/this-google-update-means-ill-never-need-chrome-again/",
-          "description": "\n                                            Tabs are going to transform the app\n                                        ...",
-          "date": "2026-12-13T11:00:10+00:00",
+          "title": "Galaxy S27 Ultra could finally fix one of the biggest complaints about the S26 Ultra",
+          "link": "https://www.androidpolice.com/galaxy-s27-ultra-could-finally-fix-one-of-biggest-complaints-about-s26-ultra/",
+          "description": "\n                                            Privacy mode could finally stop dimming your Galaxy's screen\n                                        ...",
+          "date": "2026-12-14T04:09:48+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -383,10 +208,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "Metrolist has a more user-friendly experience than YouTube Music",
-          "link": "https://www.androidpolice.com/i-used-this-third-party-youtube-music-player-for-a-year-and-now-i-cant-go-back/",
-          "description": "\n                                            Metrolist is the only way I use the service now\n                                        ...",
-          "date": "2026-12-13T00:00:10+00:00",
+          "title": "Paper Launcher just transformed my Android home screen into the coolest-looking newspaper",
+          "link": "https://www.androidpolice.com/paper-launcher-transformed-android-home-screen-into-newspaper/",
+          "description": "\n                                            I haven't seen anything quite like this\n                                        ...",
+          "date": "2026-12-14T00:00:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -395,10 +220,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "I stopped chasing Snapdragon benchmarks after a year with my Pixel 9 Pro XL proved reliability wins",
-          "link": "https://www.androidpolice.com/i-stopped-chasing-snapdragon-benchmarks-after-a-year-with-my-pixel-9-pro-xl-proved-reliability-wins/",
-          "description": "\n                                            My Google Pixel phone isn't the fastest device, but it doesn't matter anymore\n                                        ...",
-          "date": "2026-12-12T22:00:10+00:00",
+          "title": "As a Pixel 11 Pro owner, I combined Claude and Antigravity but only paid for one",
+          "link": "https://www.androidpolice.com/as-a-pixel-11-pro-owner-i-combined-claude-and-antigravity-but-only-paid-for-one/",
+          "description": "\n                                            I see free neon signs\n                                        ...",
+          "date": "2026-12-13T23:00:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -407,10 +232,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "5 Samsung Notes features Google Keep desperately needs",
-          "link": "https://www.androidpolice.com/google-keep-needs-these-samsung-notes-features/",
-          "description": "\n                                            Gemini's great, but Keep still falls short\n                                        ...",
-          "date": "2026-12-12T20:00:10+00:00",
+          "title": "I was happy paying for ChatGPT until one change made me switch to Gemini",
+          "link": "https://www.androidpolice.com/i-was-happy-paying-for-chatgpt-until-one-change-made-me-switch-to-gemini/",
+          "description": "\n                                            A changed I never asked for\n                                        ...",
+          "date": "2026-12-13T22:00:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -419,10 +244,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "I bought a new Android phone and restored my backup; so why am I setting everything up again?",
-          "link": "https://www.androidpolice.com/i-bought-new-android-phone-restored-backup-why-setting-everything-up-again/",
-          "description": "\n                                            Switching means starting over\n                                        ...",
-          "date": "2026-12-12T18:45:10+00:00",
+          "title": "I connected Google Search AI Mode to Gemini; it changed how I research with AI",
+          "link": "https://www.androidpolice.com/connect-google-search-ai-mode-to-gemini/",
+          "description": "\n                                            My research workflow just got easier\n                                        ...",
+          "date": "2026-12-13T20:00:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -431,10 +256,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "5 Google Contacts features I overlooked for years and now use daily",
-          "link": "https://www.androidpolice.com/google-contacts-more-than-store-numbers/",
-          "description": "\n                                            I thought Google Contacts was just an address book until these features changed my mind\n                                        ...",
-          "date": "2026-12-12T18:00:10+00:00",
+          "title": "How I turned my Galaxy phone into a free Stream Deck for my PC",
+          "link": "https://www.androidpolice.com/galaxy-s24-ultra-stream-deck-using-elgatos-free-app/",
+          "description": "\n                                            Elgato's free Stream Deck Mobile app turns your Android phone into a grid of shortcut keys for your PC. Here's how I set mine up for work.\n                                        ...",
+          "date": "2026-12-13T18:45:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -443,10 +268,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "I replaced Android Auto's most popular apps with better alternatives; now I can't go back",
-          "link": "https://www.androidpolice.com/replaced-android-autos-most-popular-apps-with-better-alternatives-now-i-can-not-go-back/",
-          "description": "\n                                            Superior apps, better driving experience\n                                        ...",
-          "date": "2026-12-12T16:00:10+00:00",
+          "title": "World Radios on Android Auto ended my boring playlist drives",
+          "link": "https://www.androidpolice.com/ditched-spotify-for-world-radios-on-android-auto/",
+          "description": "\n                                            Why World Radios beats my usual playlists on every drive\n                                        ...",
+          "date": "2026-12-13T18:00:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -455,10 +280,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "Droppy finally lets me control and transfer files between my Mac and Android in an instant",
-          "link": "https://www.androidpolice.com/droppy-mac-android-utility-file-sharing/",
-          "description": "\n                                            Finally an app that does everything\n                                        ...",
-          "date": "2026-12-12T13:45:10+00:00",
+          "title": "Your old phone has serious potential. [Video]",
+          "link": "https://www.androidpolice.com/video/your-old-phone-has-serious-potential-video/",
+          "description": "\n                                            These are my favorite uses for old phones!\n                                        ...",
+          "date": "2026-12-13T17:55:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -467,10 +292,10 @@
         },
         {
           "source": "Android Police - News",
-          "title": "Fitbit Air's latest update fixes its most frustrating issue, but some users can't install it",
-          "link": "https://www.androidpolice.com/google-fitbit-air-latest-update-fixes-most-frustrating-issue-but-users-cannot-install-it/",
-          "description": "\n                                            More reliable tracking, but only if the update reaches your Fitbit\n                                        ...",
-          "date": "2026-12-12T13:12:12+00:00",
+          "title": "My Samsung Routine turns my phone into a holiday detox tool without ditching it",
+          "link": "https://www.androidpolice.com/how-samsung-routines-help-my-digital-detox/",
+          "description": "\n                                            Let my phone do the work for me\n                                        ...",
+          "date": "2026-12-13T16:00:10+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -608,9 +433,81 @@
       ]
     },
     "https://hackaday.com/feed/": {
-      "etag": "\"0249c6e7bfc16b3425d5328de58846d4\"",
-      "last_modified": "Sun, 13 Dec 2026 12:00:35 GMT",
+      "etag": "\"5b74f90e6535e18dcb5893c2294b78a0\"",
+      "last_modified": "Mon, 14 Dec 2026 06:00:25 GMT",
       "cached_articles": [
+        {
+          "source": "Hackaday",
+          "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+          "link": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
+          "description": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more...",
+          "date": "2026-12-14T06:00:11+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Hackaday",
+          "title": "A Close Approach Shines Light on Nearby Asteroids",
+          "link": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
+          "description": "Astronomers are currently tracking tens of thousands of near-Earth objects (NEOs), and while none of them pose a threat to the planet so far as we know, it’s still a …read more...",
+          "date": "2026-12-14T03:00:11+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Hackaday",
+          "title": "Hackaday Links: December 13, 2026",
+          "link": "https://hackaday.com/2026/12/13/hackaday-links-december-13-2026/",
+          "description": "Good news for fans of being covertly recorded everywhere they go, rumors suggest that Motorola will be introducing a pair of earbuds with forward-looking cameras, potentially to be unveiled officially …read more...",
+          "date": "2026-12-14T00:00:33+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Hackaday",
+          "title": "Restoring a Philips PM 4422 Microcomputer Development System",
+          "link": "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/",
+          "description": "Recently [Rik] got another offer he could not refuse. Fortunately the only violence that was involved in this transaction entailed lugging a very bulky 68000-based Philips computer with built-in CRT monitor …read more...",
+          "date": "2026-12-13T21:00:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Hackaday",
+          "title": "OpenSCAD Generates a Printable Pet Palace",
+          "link": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+          "description": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly …read more...",
+          "date": "2026-12-13T18:00:37+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Hackaday",
+          "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
+          "link": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
+          "description": "Time-delay-of-arrival direction finding is conceptually simple: determine the delay in a signal’s arrival between two or more antennas, use this with its speed of propagation to find the difference in …read more...",
+          "date": "2026-12-13T15:00:17+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Hackaday",
           "title": "Commodore 128 Ship Tracker Learns ADS-B",
@@ -622,102 +519,13 @@
             "cves": [],
             "ips": []
           }
-        },
-        {
-          "source": "Hackaday",
-          "title": "Reviving a Mini Laptop with a Custom SSD",
-          "link": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
-          "description": "The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most …read more...",
-          "date": "2026-12-13T09:00:18+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Hackaday",
-          "title": "Solid State Pump can Pump Air and Some Iron",
-          "link": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
-          "description": "Compressors for workshops, aquariums, and everyday refrigeration are things we are very familiar with and use for a variety of tasks. However, they all share certain traits: loud, inefficient, but …read more...",
-          "date": "2026-12-13T06:00:39+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Hackaday",
-          "title": "Flipper Zero as a GPU Status Display",
-          "link": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
-          "description": "Thanks to the active community that’s developed around the handheld gadget, the Flipper Zero can be used for all sorts of tasks that are somewhat outside its original design. [Juan …read more...",
-          "date": "2026-12-13T03:00:34+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Hackaday",
-          "title": "A Watch That Runs on the Power of Suck",
-          "link": "https://hackaday.com/2026/12/12/a-watch-that-runs-on-the-power-of-suck/",
-          "description": "Watchmaking is a highly traditional skill that almost always fits a standard format. However, what if we changed the manner in which we power the standard wristwatch? [Works By Design] …read more...",
-          "date": "2026-12-13T00:00:44+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Hackaday",
-          "title": "Demonstrating Quantum Memory Based on a Waveguide Cavity",
-          "link": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/",
-          "description": "Although quantum processors are slowly coming along, it would be very convenient if quantum states could also be stored in special memory rather than having to make the messy round …read more...",
-          "date": "2026-12-12T21:00:50+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Hackaday",
-          "title": "Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars",
-          "link": "https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/",
-          "description": "The Saunders-Roe Nautical 4 (SR.N4) hovercraft was an absolute behemoth of a hovercraft, which regularly crossed the English Channel at a blistering pace of up to 130 km/h (81 mph) …read more...",
-          "date": "2026-12-12T18:00:32+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
         }
       ]
     },
     "https://unit42.paloaltonetworks.com/feed/": {
-      "etag": "\"d2b77e354f0620776af9bdb686fc8fd9-gzip\"",
-      "last_modified": "Sun, 13 Dec 2026 00:57:31 GMT",
-      "cached_articles": [
-        {
-          "source": "Unit 42 (Palo Alto Networks)",
-          "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
-          "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-          "description": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance.\nThe post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) appeared first on Unit 42.\n...",
-          "date": "2026-12-11T18:38:29+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-105519",
-              "CVE-2026-142748",
-              "CVE-2026-145705"
-            ],
-            "ips": []
-          }
-        }
-      ]
+      "etag": "\"5f515cf98dce20455088bad2fd99f23e-gzip\"",
+      "last_modified": "Sun, 13 Dec 2026 22:22:28 GMT",
+      "cached_articles": []
     },
     "https://redcanary.com/feed/": {
       "etag": "\"f29af2e90109d077e548741edadac9e1\"",
@@ -725,9 +533,117 @@
       "cached_articles": []
     },
     "https://www.androidauthority.com/feed/": {
-      "etag": "W/\"c77e2bbfb8ac1bc36eafa2523609da5b\"",
-      "last_modified": "Sun, 13 Dec 2026 10:00:04 GMT",
+      "etag": "W/\"2ac4ca677d39309c016132c5f3a9d22c\"",
+      "last_modified": "Mon, 14 Dec 2026 07:25:39 GMT",
       "cached_articles": [
+        {
+          "source": "Android Authority",
+          "title": "Samsung could soon launch Gold Editions of the Galaxy Watch 9 and Watch Ultra 2",
+          "link": "https://www.androidauthority.com/samsung-galaxy-watch-ultra-2-golf-edition-3745932/",
+          "description": "Samsung is taking a swing at wining over golfers once again. ...",
+          "date": "2026-12-14T07:25:39+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Samsung’s new 25W Qi2.2 three-in-one wireless charger surfaces ahead of the Galaxy S27 launch",
+          "link": "https://www.androidauthority.com/samsung-qi2-2-magnet-wireless-charger-trio-fcc-3745913/",
+          "description": "A familiar charging accessory is in for a makeover....",
+          "date": "2026-12-14T07:19:18+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Google is finally working on a Bluetooth audio upgrade users asked for in 2019",
+          "link": "https://www.androidauthority.com/android-18-beta-1-sbc-dual-channel-mode-teardown-3745931/",
+          "description": "Your old Bluetooth speaker could soon sound better....",
+          "date": "2026-12-14T06:57:41+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Pixel’s Now Playing app could soon let you choose how it searches for songs",
+          "link": "https://www.androidauthority.com/pixel-now-playing-automatic-cloud-search-apk-teardown-3745903/",
+          "description": "Google might soon give you the choice between automatic and manual cloud search....",
+          "date": "2026-12-14T06:29:02+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "WhatsApp, Instagram, and Facebook are down for thousands of users worldwide",
+          "link": "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/",
+          "description": "Meta's biggest apps are misbehaving for many users around the world....",
+          "date": "2026-12-14T05:29:05+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Android 18 Beta 1 is laying the groundwork for AV2 video support",
+          "link": "https://www.androidauthority.com/google-android-18-av2-codec-support-3745894/",
+          "description": "Google is preparing Android for the next big codec upgrade....",
+          "date": "2026-12-14T04:42:42+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Android 18 could finally let you block spammers by area code or prefix",
+          "link": "https://www.androidauthority.com/android-18-block-calls-area-code-prefix-apk-teardown-3745886/",
+          "description": "Fighting spam calls could soon get a lot easier....",
+          "date": "2026-12-14T04:39:28+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "Exclusive: Google is giving Pixel’s Now Playing a major upgrade, and we’ve got an early look",
+          "link": "https://www.androidauthority.com/google-pixel-now-playing-upgrade-3745876/",
+          "description": "It looks like Now Playing will soon become much more than just a background music discovery tool....",
+          "date": "2026-12-14T03:24:30+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Android Authority",
+          "title": "I tested the iPhone 18 Pro Max’s 60W charging, and Google’s Pixel looks embarrassingly slow",
+          "link": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+          "description": "iPhone 18 Pro Max vs Galaxy S26 Ultra vs Pixel 11 Pro XL: Which charges the fastest?...",
+          "date": "2026-12-13T12:00:38+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Android Authority",
           "title": "Tested: How much data does Spotify really use, and 3 ways to cut it",
@@ -739,13 +655,19 @@
             "cves": [],
             "ips": []
           }
-        },
+        }
+      ]
+    },
+    "https://isc.sans.edu/rssfeed.xml": {
+      "etag": "\"233b-662936ac59080\"",
+      "last_modified": "Mon, 14 Dec 2026 07:59:11 GMT",
+      "cached_articles": [
         {
-          "source": "Android Authority",
-          "title": "I tested YouTube’s mobile data usage, and one setting mattered more than any other",
-          "link": "https://www.androidauthority.com/youtube-mobile-data-usage-3745189/",
-          "description": "Your travel data pack can stretch quite far with the right YouTube settings....",
-          "date": "2026-12-12T13:00:02+00:00",
+          "source": "SANS ISC StormCast",
+          "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+          "link": "https://isc.sans.edu/diary/rss/33622",
+          "description": " Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.\r...",
+          "date": "2026-12-14T06:30:32+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -753,11 +675,11 @@
           }
         },
         {
-          "source": "Android Authority",
-          "title": "I tested three of the best flagship phone batteries, and I’d pick the Pixel 11 Pro XL",
-          "link": "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670/",
-          "description": "The iPhone 18 Pro Max has the biggest battery, but can it outlast the latest Pixel and Galaxy?...",
-          "date": "2026-12-12T11:00:23+00:00",
+          "source": "SANS ISC StormCast",
+          "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+          "link": "https://isc.sans.edu/diary/rss/33620",
+          "description": "",
+          "date": "2026-12-14T02:00:02+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -765,23 +687,11 @@
           }
         },
         {
-          "source": "Android Authority",
-          "title": "Google is shutting down the Nest app: Do these 3 things before January 25",
-          "link": "https://www.androidauthority.com/google-nest-shutdown-january-25-3744851/",
-          "description": "Once your data is safely backed up, there is no harm in letting Google handle the final device transfer....",
-          "date": "2026-12-12T10:00:44+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Android Authority",
-          "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
-          "link": "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
-          "description": "OpenAI calls new GPT-6.3 Astra its fastest frontier model yet....",
-          "date": "2026-12-11T23:15:20+00:00",
+          "source": "SANS ISC StormCast",
+          "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+          "link": "https://isc.sans.edu/diary/rss/33618",
+          "description": " ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach productio...",
+          "date": "2026-12-13T15:02:32+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -789,11 +699,6 @@
           }
         }
       ]
-    },
-    "https://isc.sans.edu/rssfeed.xml": {
-      "etag": "\"210a-662828276facc\"",
-      "last_modified": "Sun, 13 Dec 2026 11:48:54 GMT",
-      "cached_articles": []
     },
     "https://blog.talosintelligence.com/rss/": {
       "etag": "W/\"92584-BZrREYdopm8nnsF4oe7GGfNK+o8\"",
@@ -886,8 +791,68 @@
     },
     "https://www.phoronix.com/rss.php": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 12:00:17 GMT",
+      "last_modified": "Mon, 14 Dec 2026 08:00:58 GMT",
       "cached_articles": [
+        {
+          "source": "Phoronix",
+          "title": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code",
+          "link": "https://www.phoronix.com/news/PureDarwin-2026.12",
+          "description": "Coming as a surprise today is a new version of PureDarwin, the community project building off Apple's open-source Darwin releases with the XNU kernel and Unix components ultimately powering macOS.  After an eight year hiatus, this two decade old open-source project is out with a new version......",
+          "date": "2026-12-13T20:41:55-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Linux 7.4-rc7 Released - Torvalds: \"Just Ignore That LLM Noise For The Season\"",
+          "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
+          "description": "Linux 7.4-rc7 is out today as the latest kernel test release ahead of the stable Linux 7.4 kernel hopefully releasing next Sunday, 20 December......",
+          "date": "2026-12-13T17:45:12-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
+          "link": "https://www.phoronix.com/news/Gravity-Linux-Apple-M4",
+          "description": "Gravity Linux was announced a few months back as a new Linux distribution aiming for a nicer Apple Silicon experience especially among the M4 hardware and later where Asahi Linux is still enabling and then especially compared to the mainline Linux kernel state. Like Aurora Silicon, Gravity Linux is ...",
+          "date": "2026-12-13T15:12:02-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Debian 14 \"Forky\" Artwork Voting Underway",
+          "link": "https://www.phoronix.com/news/Debian-14-Artwork-Voting",
+          "description": "With the Debian 14 \"Forky\" release expected in 2027 and in advance of the upcoming but yet to be finalized freeze dates, Debian 14 artwork voting is now underway......",
+          "date": "2026-12-13T14:56:31-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Phoronix",
+          "title": "Experimental ReFS Linux Driver Adds Initial Write Support",
+          "link": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
+          "description": "As reported on last month, AI and reverse engineering led to a new Linux driver for Microsoft's ReFS. That driver was initially read-only, but following additional work by its lead developer and leveraging AI agents, there is preliminary write support......",
+          "date": "2026-12-13T09:00:41-05:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Phoronix",
           "title": "RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0",
@@ -947,98 +912,13 @@
             "cves": [],
             "ips": []
           }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Bcachefs Now \"100% Rust\" With Conversion Complete From C",
-          "link": "https://www.phoronix.com/news/Bcachefs-100p-Rust",
-          "description": "The Bcachefs file-system implementation by Kent Overstreet is now \"100% Rust\" after finishing the conversion from C to the Rust programming language......",
-          "date": "2026-12-12T10:34:56-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions",
-          "link": "https://www.phoronix.com/news/MidnightBSD-4.1",
-          "description": "MidnightBSD 4.1 released today as the latest feature update to this desktop-focused BSD  distribution......",
-          "date": "2026-12-12T06:38:22-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations",
-          "link": "https://www.phoronix.com/news/Plasma-6.9-Auto-Screen-Bright",
-          "description": "KDE developers remain very busy working on the Plasma 6.9 desktop ahead of the holidays. This Week in Plasma is out with its latest issue on the newest Plasma 6.9 developments in working toward the stable v6.9 debut in February......",
-          "date": "2026-12-12T06:07:26-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
-          "link": "https://www.phoronix.com/news/Windows-WSL-3.1-Released",
-          "description": "Microsoft released WSL 3.1 on Friday as their newest feature update to Windows Subsystem for Linux......",
-          "date": "2026-12-12T05:52:46-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Phoronix",
-          "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
-          "link": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
-          "description": "Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets......",
-          "date": "2026-12-12T05:40:17-05:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
         }
       ]
     },
     "https://research.checkpoint.com/feed/": {
-      "etag": "W/\"a47d1d3d377bf35b240caa4c09731334\"",
-      "last_modified": "Thu, 10 Dec 2026 17:21:05 GMT",
-      "cached_articles": [
-        {
-          "source": "Check Point Research",
-          "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
-          "link": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-          "description": "As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and authorized, legitimate inte...",
-          "date": "2026-12-10T15:38:28+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Check Point Research",
-          "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
-          "link": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
-          "description": "Key Notes Introduction Check Point Research first identified Caspian Raven in October 2026 while tracking the use of tunneling techniques, including SSH tunnels established with PuTTY’s Plink utility. The investigation revealed that the actor targeted high-profile defense and energy organizations, p...",
-          "date": "2026-12-09T14:00:31+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        }
-      ]
+      "etag": "W/\"3646d183911fcfe822d4c92765731aae\"",
+      "last_modified": "Sun, 13 Dec 2026 12:08:27 GMT",
+      "cached_articles": []
     },
     "https://www.php.net/news.rss": {
       "etag": "\"4205f-662720b8d3f83\"",
@@ -1047,7 +927,7 @@
     },
     "https://developer.joomla.org/security-centre.feed?type=rss": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 11:50:56 GMT",
+      "last_modified": "Mon, 14 Dec 2026 08:01:10 GMT",
       "cached_articles": []
     },
     "https://www.welivesecurity.com/feed/": {
@@ -1058,7 +938,32 @@
     "https://www.theregister.com/security/headlines.atom": {
       "etag": null,
       "last_modified": null,
-      "cached_articles": []
+      "cached_articles": [
+        {
+          "source": "The Register - Security",
+          "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+          "link": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+          "description": " Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity ...",
+          "date": "2026-12-14T07:29:00+01:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "The Register - Security",
+          "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+          "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+          "description": " PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more ...",
+          "date": "2026-12-14T02:08:39+01:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        }
+      ]
     },
     "https://spectrum.ieee.org/rss/fulltext": {
       "etag": "\"1dbab314cc49ffb4f0cf736176d3f9a3\"",
@@ -1133,19 +1038,139 @@
       ]
     },
     "https://www.crowdstrike.com/blog/feed/": {
-      "etag": "\"154b-66282a5097e43-gzip\"",
-      "last_modified": "Sun, 13 Dec 2026 11:58:34 GMT",
+      "etag": "\"154b-66292ec79b174-gzip\"",
+      "last_modified": "Mon, 14 Dec 2026 07:23:52 GMT",
       "cached_articles": []
     },
     "https://blog.rapid7.com/rss/": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 11:47:36 GMT",
+      "last_modified": "Mon, 14 Dec 2026 07:47:16 GMT",
       "cached_articles": []
     },
     "https://www.tomshardware.com/feeds/all": {
       "etag": null,
       "last_modified": null,
       "cached_articles": [
+        {
+          "source": "Tom's Hardware",
+          "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
+          "link": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+          "description": "\n                             In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations. \n                                                                                                            ...",
+          "date": "2026-12-13T19:22:59+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
+          "link": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
+          "description": "\n                             Uniformation’s S10 is a resin 3D printer with a built-in wash station and heated drying. However, you still remove the supports and cure the print yourself. The S10 also has a heated vat, air filtration, and a camera. \n                                                   ...",
+          "date": "2026-12-13T16:30:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
+          "link": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+          "description": "\n                             A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone. \n                                                                                                            ...",
+          "date": "2026-12-13T15:53:09+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
+          "link": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
+          "description": "\n                             Electronics wizard Dosdude1 gave a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed and has shared the custom replacement drive design on GitHub. \n                                                                                              ...",
+          "date": "2026-12-13T14:55:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+          "link": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+          "description": "\n                             City defense game Kyiv 2027 is scheduled for launch at the end of 2027. \n                                                                                                            ...",
+          "date": "2026-12-13T14:25:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
+          "link": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
+          "description": "\n                             A video from Airshow China 2026 captures a simulated assault on a strategic Chinese facility by a 400-strong drone swarm being countered by a throng of 610 interceptor drones. \n                                                                                             ...",
+          "date": "2026-12-13T14:00:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+          "description": "\n                             SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best. \n                                                                                                            ...",
+          "date": "2026-12-13T13:30:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+          "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+          "description": "\n                             Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027. \n                                                                                                            ...",
+          "date": "2026-12-13T13:05:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+          "description": "\n                             Five TSMC Lego sets are up for pre-order on the official employee store. \n                                                                                                            ...",
+          "date": "2026-12-13T12:35:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+          "description": "\n                             Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs. \n                                                                                                            ...",
+          "date": "2026-12-13T12:05:00+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Tom's Hardware",
           "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
@@ -1193,192 +1218,12 @@
             "cves": [],
             "ips": []
           }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off",
-          "link": "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount",
-          "description": "\n                             The 27-inch QHD OLED monitor for Asus offers a 280 Hz refresh rate, 0.03ms response time, and impressive HDR performance. \n                                                                                                            ...",
-          "date": "2026-12-12T19:40:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling",
-          "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-          "description": "\n                             Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands. \n                                                                               ...",
-          "date": "2026-12-12T19:05:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more",
-          "link": "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials",
-          "description": "\n                             GitHub user spin311 built this tool to automatically claim free Epic Games and decided to share it with the world. \n                                                                                                            ...",
-          "date": "2026-12-12T16:40:31+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
-          "link": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled",
-          "description": "\n                             Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting. \n                                                                                                            ...",
-          "date": "2026-12-12T16:20:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives",
-          "link": "https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local",
-          "description": "\n                             We run through everything you might have missed on our Premium subscription service, including extensive tests around the best memory speeds for AM5 CPUs, an exploration of whether flash prices are going to get lower, and much more. \n                                    ...",
-          "date": "2026-12-12T16:05:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
-          "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
-          "description": "\n                             The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9 9950X3D2. \n                                                             ...",
-          "date": "2026-12-12T15:40:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates",
-          "link": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
-          "description": "\n                             Irish families and households are reeling from increasing electricity costs associated with demand from AI data centers. A new report says Half of Dublin’s energy and 23% of Irish supply goes to data centers. \n                                                            ...",
-          "date": "2026-12-12T14:35:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions",
-          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
-          "description": "\n                             Billionaire AI mogul Dario Amodei is fond of animals and “consults” his horse for big decisions when he’s in his vacation home in Italy. \n                                                                                                            ...",
-          "date": "2026-12-12T14:19:45+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox",
-          "link": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
-          "description": "\n                             A Redditor says a Corsair Vengeance DDR5-6000 64GB memory kit ordered directly was left in their mailbox inside a cardboard box with crumpled paper for padding. \n                                                                                                            ...",
-          "date": "2026-12-12T14:05:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Grab a new pre-built gaming PC before the holidays, starting from $1,099",
-          "link": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
-          "description": "\n                             These are some of the best deals on pre-built gaming PCs with current-gen AMD and Nvidia graphics cards available for you to buy right now before the holidays. \n                                                                                                            ...",
-          "date": "2026-12-12T13:35:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Dad turns Raspberry Pi into 3D-printed vinyl-themed retro gaming console; games load via NFC",
-          "link": "https://www.tomshardware.com/video-games/retro-gaming/dad-turns-raspberry-pi-into-3d-printed-vinyl-themed-retro-gaming-console-games-load-via-nfc-built-using-off-the-shelf-parts-for-usd271-project-loads-nintendo-and-playstation",
-          "description": "\n                             A dad has solved the \"looking for a save point\" argument with a custom gaming emulation box. \n                                                                                                            ...",
-          "date": "2026-12-12T13:10:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
-          "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-          "description": "\n                             Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG. \n                                                                                                            ...",
-          "date": "2026-12-12T12:35:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
-          "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
-          "description": "\n                             A jet-powered Russian Shahed drone was stopped dead in its tracks by an AI-guided interceptor for the first time, reports the Ministry of Defense of Ukraine. \n                                                                                                            ...",
-          "date": "2026-12-12T12:05:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial",
-          "link": "https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration",
-          "description": "\n                             'It just becomes irresponsible for us not to do what we need to do to ensure that we can defend ourselves in that critical domain.' \n                                                                                                            ...",
-          "date": "2026-12-12T11:35:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
-          "link": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
-          "description": "\n                             Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers amid a dearth of local talent. That intense competition could threaten Samsung's 2027 ramp of 2nm chip production. \n                                                         ...",
-          "date": "2026-12-12T11:05:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
         }
       ]
     },
     "https://www.darkreading.com/rss.xml": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 12:01:03 GMT",
+      "last_modified": "Mon, 14 Dec 2026 08:01:10 GMT",
       "cached_articles": []
     },
     "https://kb.cert.org/vuls/atomfeed/": {
@@ -1401,12 +1246,12 @@
     },
     "https://security.googleblog.com/feeds/posts/default": {
       "etag": null,
-      "last_modified": "Thu, 10 Dec 2026 00:02:53 GMT",
+      "last_modified": "Sun, 13 Dec 2026 22:37:27 GMT",
       "cached_articles": []
     },
     "https://aws.amazon.com/security/security-bulletins/feed/": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 11:25:05 GMT",
+      "last_modified": "Mon, 14 Dec 2026 07:25:05 GMT",
       "cached_articles": [
         {
           "source": "AWS Security Bulletins",
@@ -1484,21 +1329,8 @@
     },
     "https://aws.amazon.com/blogs/security/feed/": {
       "etag": null,
-      "last_modified": "Sat, 12 Dec 2026 00:51:41 GMT",
-      "cached_articles": [
-        {
-          "source": "AWS Security Blog",
-          "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
-          "link": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
-          "description": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most security conscious customers around the world, we continually invest in capabilities that allow customers...",
-          "date": "2026-12-10T18:30:33+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        }
-      ]
+      "last_modified": "Mon, 14 Dec 2026 05:37:48 GMT",
+      "cached_articles": []
     },
     "https://therecord.media/feed": {
       "etag": null,
@@ -1517,7 +1349,7 @@
     },
     "https://community.joomla.org/blogs.feed?type=rss": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 11:50:56 GMT",
+      "last_modified": "Mon, 14 Dec 2026 08:01:10 GMT",
       "cached_articles": []
     },
     "https://www.hackread.com/feed/": {
@@ -1588,7 +1420,7 @@
     },
     "https://health-isac.org/feed/": {
       "etag": null,
-      "last_modified": "Sat, 12 Dec 2026 16:11:02 GMT",
+      "last_modified": "Sun, 13 Dec 2026 16:11:31 GMT",
       "cached_articles": [
         {
           "source": "Health-ISAC",
@@ -1869,9 +1701,21 @@
       ]
     },
     "https://www.wordfence.com/feed/": {
-      "etag": "\"f10002e6960e4b45b27d7fb23484e670\"",
-      "last_modified": "Fri, 11 Dec 2026 14:42:58 GMT",
+      "etag": "\"22ef8667be34b5c9c95fa9a68a0a509d\"",
+      "last_modified": "Mon, 14 Dec 2026 04:38:25 GMT",
       "cached_articles": [
+        {
+          "source": "Wordfence Security Blog",
+          "title": "PSA: Supply Chain Compromise in Popup Maker via Poisoned Notification Feeds",
+          "link": "https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/",
+          "description": "Immediate action: If your site runs or may run Popup Maker Core 1.17.1 through 1.24.0, do not open wp-admin to perform the update. Close existing wp-admin tabs and update from your hosting control panel or with wp --skip-plugins --skip-themes plugin update popup-maker --version=1.25.0. If you cannot...",
+          "date": "2026-12-14T04:38:25+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [],
+            "ips": []
+          }
+        },
         {
           "source": "Wordfence Security Blog",
           "title": "Wordfence Intelligence Weekly WordPress Vulnerability Report (November 30, 2026 to December 6, 2026)",
@@ -1890,18 +1734,6 @@
           "link": "https://www.wordfence.com/blog/2026/12/wordfence-bug-bounty-program-monthly-report-august-2026/",
           "description": "In August 2026, the Wordfence Bug Bounty Program received 1252 vulnerability submissions from our growing community of security researchers working to improve the overall security posture of the WordPress ecosystem. These submissions are reviewed, triaged, and processed by the Wordfence Threat Intel...",
           "date": "2026-12-09T18:26:29+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Wordfence Security Blog",
-          "title": "PSA: Supply Chain Compromise in ExtendThemes Ecosystem via Poisoned Notification Feeds",
-          "link": "https://www.wordfence.com/blog/2026/12/extendthemes-supply-chain-compromise/",
-          "description": "On December 6th, 2026, Théophile Bellintani notified the Wordfence Threat Response Team of an active supply chain compromise affecting ExtendThemes, a WordPress plugin and theme vendor whose products are distributed through the official WordPress.org repository. The vendor’s flagship page builder, K...",
-          "date": "2026-12-06T14:58:31+00:00",
           "date_unknown": false,
           "iocs": {
             "cves": [],
@@ -2008,7 +1840,7 @@
     },
     "https://googleprojectzero.blogspot.com/feeds/posts/default": {
       "etag": null,
-      "last_modified": "Thu, 10 Dec 2026 17:59:46 GMT",
+      "last_modified": "Sun, 13 Dec 2026 19:01:51 GMT",
       "cached_articles": [
         {
           "source": "Project Zero (Google)",
@@ -2197,21 +2029,6 @@
             "ips": []
           },
           "no_push": false
-        },
-        {
-          "source": "CISA - Known Exploited Vulnerabilities",
-          "title": "CISA KEV: CVE-2026-145693 — Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-          "description": "Exploited in the wild (CISA Known Exploited Vulnerabilities, adăugat 2026-12-07). Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by...",
-          "date": "2026-12-07T00:00:00+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-145693"
-            ],
-            "ips": []
-          },
-          "no_push": false
         }
       ]
     },
@@ -2316,126 +2133,6 @@
       "cached_articles": [
         {
           "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-150514 (CVSS 9.6) Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows perm",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514",
-          "description": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/creat...",
-          "date": "2026-12-12T01:17:12.117000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-150514"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2025-8387 (CVSS 9.8) The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation i",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387",
-          "description": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's serv...",
-          "date": "2026-12-12T10:19:00.047000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2025-8387"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-150421 (CVSS 10.0) A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421",
-          "description": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could...",
-          "date": "2026-12-12T17:19:19.910000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-150421"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-150649 (CVSS 9.8) Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db Post",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
-          "description": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS com...",
-          "date": "2026-12-12T17:19:23.550000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-150649"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-150683 (CVSS 9.9) Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate hold",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
-          "description": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming...",
-          "date": "2026-12-12T17:19:30.110000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-150683"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-150684 (CVSS 9.9) Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to b",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
-          "description": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call...",
-          "date": "2026-12-12T17:19:30.303000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-150684"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-130877 (CVSS 9.9) A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated us",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
-          "description": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An att...",
-          "date": "2026-12-12T19:19:44.563000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-130877"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
-          "title": "NVD critical vulnerability: CVE-2026-150428 (CVSS 9.1) A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
-          "description": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early a...",
-          "date": "2026-12-12T19:19:46.650000+00:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-150428"
-            ],
-            "ips": []
-          },
-          "no_push": true
-        },
-        {
-          "source": "NVD NIST - Critical CVEs",
           "title": "NVD critical vulnerability: CVE-2026-150454 (CVSS 10.0) A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the f",
           "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
           "description": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit ...",
@@ -2463,12 +2160,117 @@
             "ips": []
           },
           "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-150724 (CVSS 9.1) A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of t",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724",
+          "description": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploitation of the attack is possible. The exploit has been publi...",
+          "date": "2026-12-13T16:17:47.020000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-150724"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-151066 (CVSS 9.1) D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151066",
+          "description": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp. Unauthenticated attackers can send multipart filenames containing ../ sequences to create, overwrite or dele...",
+          "date": "2026-12-13T16:17:48.680000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-151066"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-151073 (CVSS 9.8) D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073",
+          "description": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbit...",
+          "date": "2026-12-13T16:17:49.277000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-151073"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-150737 (CVSS 9.9) A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737",
+          "description": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been published and m...",
+          "date": "2026-12-13T18:17:35.610000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-150737"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-151154 (CVSS 9.8) FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_r",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154",
+          "description": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free shell payload that b...",
+          "date": "2026-12-14T02:17:46.480000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-151154"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-150795 (CVSS 10.0) A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an un",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795",
+          "description": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public and could be used....",
+          "date": "2026-12-14T05:19:35.413000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-150795"
+            ],
+            "ips": []
+          },
+          "no_push": true
+        },
+        {
+          "source": "NVD NIST - Critical CVEs",
+          "title": "NVD critical vulnerability: CVE-2026-150804 (CVSS 9.9) A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150804",
+          "description": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO of the file src/state-io.cts of the component gsd-mcp-server. The manipulation of the argument path results in path traversal. The attack may be performed from remote. The exploit has been ...",
+          "date": "2026-12-14T07:19:00.320000+00:00",
+          "date_unknown": false,
+          "iocs": {
+            "cves": [
+              "CVE-2026-150804"
+            ],
+            "ips": []
+          },
+          "no_push": true
         }
       ]
     },
     "https://9to5google.com/category/security/feed/": {
-      "etag": "\"1e51b774add8ccc5a5fd4ebd80e2fca0\"",
-      "last_modified": "Sat, 12 Dec 2026 19:14:22 GMT",
+      "etag": "\"5d5011affc847aa08c16e9055cae9f0e\"",
+      "last_modified": "Sun, 13 Dec 2026 14:00:02 GMT",
       "cached_articles": []
     },
     "https://securelist.com/feed/": {
@@ -3251,359 +3053,21 @@
             "cves": [],
             "ips": []
           }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1208: MLflow  PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1208/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1207: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1207/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1206: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1206/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1205: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1205/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1204: MLflow Spark  _load_spark_connect_model Code Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1204/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs ...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1203: MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1203/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs ...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1202: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1202/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs ...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1201: MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1201/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1200/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.3....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1199: InfiniFlow RAGFlow StringTransform Server-Side Template Injection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1199/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-28797, CVE-2026-45312....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-28797",
-              "CVE-2026-45312"
-            ],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1198: NVIDIA NVTabular Workflow Unsafe Reflection Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1198/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NVTabular. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The follo...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1197/",
-          "description": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.3. The following CVEs are assigned: CVE-2026-144700....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-144700"
-            ],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1196: Netdata Agent ebpf.plugin Untrusted Search Path Local Privilege Escalation Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1196/",
-          "description": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1195/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.9. The following CVEs are assigned: CVE-2026-123135....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [
-              "CVE-2026-123135"
-            ],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1194: Netdata Agent cgroup-network Untrusted Search Path Local Privilege Escalation Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1194/",
-          "description": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1193: Netdata Agent ndsudo Command Directory Traversal Local Privilege Escalation Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1193/",
-          "description": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following ...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1192: (Pwn2Own) Music Assistant Authentication Bypass Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1192/",
-          "description": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1191: Netdata Agent go.d.plugin Inclusion of Functionality from Untrusted Control Sphere Local Privilege Escalation Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1191/",
-          "description": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1190: (Pwn2Own) Music Assistant Plex Provider FFconcat CRLF Injection Information Disclosure Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1190/",
-          "description": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.3....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1189: (Pwn2Own) Music Assistant AirPlay CRLF Injection Information Disclosure Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1189/",
-          "description": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.3....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1188: (Pwn2Own) Music Assistant imageproxy Server-Side Request Forgery Information Disclosure Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1188/",
-          "description": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.8....",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1187: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1187/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rat...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1186: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1186/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rat...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1185: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1185/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rat...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1184: Linux Kernel vmwgfx Dirty Tracking Out-Of-Bounds Write Local Privilege Escalation Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1184/",
-          "description": "This vulnerability allows local attackers to escalate privileges on affected installations of Linux Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following C...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1183: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1183/",
-          "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following ...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
-        },
-        {
-          "source": "Zero Day Initiative",
-          "title": "ZDI-26-1182: NetBSD Kernel Lua Out-Of-Bounds Write Local Privilege Escalation Vulnerability",
-          "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1182/",
-          "description": "This vulnerability allows local attackers to escalate privileges on affected installations of NetBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following ...",
-          "date": "2026-12-07T00:00:00-06:00",
-          "date_unknown": false,
-          "iocs": {
-            "cves": [],
-            "ips": []
-          }
         }
       ]
     }
   },
   "feed_health": {
-    "updated": "2026-12-13T12:01:39.023231+00:00",
-    "ok": 52,
+    "updated": "2026-12-14T08:01:46.351439+00:00",
+    "ok": 57,
     "total": 60,
     "failed": {
-      "HackRead": "Parse: mismatched tag: line 93, column 2",
-      "Joomla Security Announcements": "Parse: mismatched tag: line 93, column 2",
-      "SANS ISC StormCast": "Parse: syntax error: line 1, column 0",
-      "Joomla Community News": "Parse: mismatched tag: line 93, column 2",
       "Huntress Blog": "HTTPError: HTTP Error 403: Forbidden",
-      "The Register - Security": "Parse: not well-formed (invalid token): line 7, column 22",
       "CERT-EU - Security Advisories": "TimeoutError: The read operation timed out",
       "CERT-EU - Threat Intelligence": "TimeoutError: The read operation timed out"
     }
   },
   "notified": {
-    "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": "2026-12-07T07:10:25.533779+00:00",
-    "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": "2026-12-07T07:10:25.533779+00:00",
     "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": "2026-12-07T08:40:20.248056+00:00",
     "https://health-isac.org/health-isac-daily-cyber-headlines-december-7-2026/": "2026-12-07T10:40:33.035645+00:00",
     "https://www.csoonline.com/article/4257305/cisa-sounds-the-alarm-on-exploited-azure-and-pingidm-flaws.html": "2026-12-07T12:00:33.534747+00:00",
@@ -4183,5 +3647,5 @@
     "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/": "2026-12-11T22:21:14.702403+00:00"
   },
   "notified_seeded": true,
-  "last_email_date": "2026-12-13"
+  "last_email_date": "2026-12-14"
 }
