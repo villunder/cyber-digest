@@ -37,10 +37,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Restore engine state (ETag cache, notified, last email)
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: security_engine_cache.json
           key: engine-state-${{ github.run_id }}
@@ -48,14 +48,14 @@ jobs:
             engine-state-
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install defusedxml
+          pip install -r requirements.txt
 
       - name: Run Security Digest Engine
         env:
@@ -86,13 +86,13 @@ jobs:
           cp index.html _site/index.html
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload Artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: '_site'
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

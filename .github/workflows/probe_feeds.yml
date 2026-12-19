@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
-      - run: pip install defusedxml
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
       - name: Probe candidate feeds
         run: python tests/probe_feeds.py
