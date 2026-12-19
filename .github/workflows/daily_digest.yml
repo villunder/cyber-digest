@@ -2,9 +2,10 @@ name: Daily Security Digest
 
 on:
   schedule:
-    # Rezervă orară. Declanșarea principală este Cloudflare Worker-ul „cyber-digest-trigger” (la 10 min),
-    # care apelează workflow_dispatch. Minutul 17 evită orele de vârf ale GitHub.
-    - cron: '17 * * * *'
+    # De 2 ori pe zi: 05:17 și 14:17 UTC (≈ 07:17 și 16:17 ora României iarna, 08:17 și 17:17 vara).
+    # Minutul 17 evită orele de vârf ale GitHub. Atenție: Cloudflare Worker-ul „cyber-digest-trigger” apelează
+    # workflow_dispatch separat; ca digestul să ruleze doar de 2 ori pe zi, programarea lui trebuie oprită/schimbată.
+    - cron: '17 5,14 * * *'
   workflow_dispatch:
     inputs:
       force_refresh:

@@ -980,7 +980,7 @@ def build_web_dashboard(categorized):
             {generate_cards_html(categorized['general'], 'general-card')}
         </div>
         <p class="no-data" id="noMatch" hidden>Niciun rezultat pentru filtrul curent.</p>
-        <footer class="sig"><span>Date din surse publice de securitate, agregate și ierarhizate automat.</span><span>Reîmprospătare automată la 10 minute</span></footer>
+        <footer class="sig"><span>Date din surse publice de securitate, agregate și ierarhizate automat.</span><span>Reîmprospătare automată de 2 ori pe zi</span></footer>
     </div>
     <script>
         let currentCategory = 'all';
