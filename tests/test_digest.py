@@ -3,6 +3,8 @@ os.environ.pop("NTFY_TOPIC", None)
 spec = importlib.util.spec_from_file_location("d", "digest.py")
 d = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(d)
+import tempfile
+d.CACHE_FILENAME = os.path.join(tempfile.mkdtemp(), "test_cache.json")  # nu atingem starea reală
 now = datetime.datetime.now(datetime.timezone.utc)
 
 def rfc(dt):

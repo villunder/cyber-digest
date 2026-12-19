@@ -1,8 +1,10 @@
-import importlib.util, datetime, json, urllib.error, urllib.parse
+import importlib.util, datetime, json, os, urllib.error, urllib.parse
 
 spec = importlib.util.spec_from_file_location("d", "digest.py")
 d = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(d)
+import tempfile
+d.CACHE_FILENAME = os.path.join(tempfile.mkdtemp(), "test_cache.json")  # nu atingem starea reală
 
 utc = datetime.timezone.utc
 now = datetime.datetime.now(utc)

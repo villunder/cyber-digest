@@ -103,10 +103,9 @@ RSS_SOURCES = [
     {"name": "Censys Research", "url": "https://censys.com/feed/", "priority": 75},
 
     # Android și Securitate Mobilă
-    {"name": "Google Online Security Blog", "url": "https://security.googleblog.com/feeds/posts/default", "priority": 85},
+    {"name": "Google - Safety & Security", "url": "https://blog.google/technology/safety-security/rss/", "priority": 85},  # feed-ul vechi security.googleblog.com e mort din 2026
     {"name": "Android Police - News", "url": "https://www.androidpolice.com/feed/", "priority": 60},
     {"name": "Android Authority", "url": "https://www.androidauthority.com/feed/", "priority": 60},
-    {"name": "9to5Google - Security", "url": "https://9to5google.com/category/security/feed/", "priority": 65},
 
     # Hardware Hacks și Securitate Low-Level / Embedded
     {"name": "Hackaday", "url": "https://hackaday.com/feed/", "priority": 65},
@@ -175,7 +174,7 @@ HOURS_LOOKBACK = 36
 LONG_WINDOW_HOURS = 168
 LONG_WINDOW_SOURCES = {
     "Joomla Security Announcements", "Joomla Community News", "PHP.net News", "PHP.net - Releases",
-    "Wordfence Security Blog", "Project Zero (Google)", "Google Online Security Blog",
+    "Wordfence Security Blog", "Project Zero (Google)", "Google - Safety & Security",
     "PortSwigger Web Security", "NCSC UK - News & Threats", "GitHub Security Advisories",
     "Kaspersky Securelist", "DNSC - Știri și alerte", "CISA - Known Exploited Vulnerabilities",
     "CERT-EU - Security Advisories", "CERT/CC - Vulnerability Notes", "AWS Security Bulletins",
@@ -184,7 +183,7 @@ LONG_WINDOW_SOURCES = {
 # Surse de consum/hardware: păstrăm doar articolele cu semnal real de securitate.
 NOISY_SOURCES = {
     "Android Authority", "Android Police - News", "Tom's Hardware", "Phoronix",
-    "Hackaday", "IEEE Spectrum", "9to5Google - Security",
+    "Hackaday", "IEEE Spectrum",
 }
 KEYWORDS_STRICT_SECURITY = [
     "cve-", "vulnerability", "vulnerabilities", "exploit", "exploited", "malware", "ransomware",
@@ -314,13 +313,29 @@ def extract_iocs(text):
 HTTP_RETRY_ATTEMPTS = 3
 HTTP_RETRY_BACKOFF_BASE = 1.5
 
+MAX_FEED_BYTES = 20_000_000
+
+
+def _maybe_gunzip(body, content_encoding=None):
+    """Unele CDN-uri trimit gzip fără Accept-Encoding; decomprimăm cu limită de mărime (anti zip-bomb)."""
+    if body[:2] == b"\x1f\x8b" or "gzip" in (content_encoding or "").lower():
+        import zlib
+        dec = zlib.decompressobj(16 + zlib.MAX_WBITS)
+        out = dec.decompress(body, MAX_FEED_BYTES)
+        if dec.unconsumed_tail:
+            raise ValueError("feed prea mare după decomprimare")
+        return out
+    return body
+
+
 def _fetch_url_with_retry(url, headers, timeout):
     last_error = None
     for attempt in range(HTTP_RETRY_ATTEMPTS):
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as response:
-                return response.read(), response.headers.get('ETag'), response.headers.get('Last-Modified'), 200
+                body = _maybe_gunzip(response.read(MAX_FEED_BYTES), response.headers.get('Content-Encoding'))
+                return body, response.headers.get('ETag'), response.headers.get('Last-Modified'), 200
         except urllib.error.HTTPError as e:
             if e.code == 304:
                 return b"", None, None, 304
@@ -456,6 +471,25 @@ def _restore_cached_articles(cache_entry):
         art['date_obj'] = art.get('date')
     return cached_arts
 
+def _entry_link(item):
+    """RSS: <link>text</link>. Atom: mai multe <link>; alegem rel="alternate" (sau fără rel), nu „replies”/„edit”/„self”
+    (Blogger pune primul link spre feed-ul de comentarii, ceea ce ducea cititorul la un XML în loc de articol)."""
+    link = item.find('link')
+    if link is not None and link.text and link.text.strip():
+        return link.text.strip()
+    fallback = None
+    for ln in item.findall(f'{ATOM_NS}link'):
+        href = ln.attrib.get('href')
+        if not href:
+            continue
+        if ln.attrib.get('rel', 'alternate') == 'alternate':
+            return href
+        fallback = fallback or href
+    if link is not None and link.attrib.get('href'):
+        return link.attrib['href']
+    return fallback or '#'
+
+
 def fetch_single_feed(source, http_cache):
     if source.get('type') in ('cisa_kev', 'nvd_api'):
         return fetch_json_source(source, http_cache)
@@ -489,13 +523,11 @@ def fetch_single_feed(source, http_cache):
         items = root.findall('.//item') or root.findall(f'.//{ATOM_NS}entry')
         for item in items:
             title_node = first_not_none(item.find('title'), item.find(f'{ATOM_NS}title'))
-            link_node = first_not_none(item.find('link'), item.find(f'{ATOM_NS}link'))
             desc_node = first_not_none(item.find('description'), item.find(f'{ATOM_NS}summary'), item.find(f'{ATOM_NS}content'))
             date_node = first_not_none(item.find('pubDate'), item.find(f'{ATOM_NS}published'), item.find(f'{ATOM_NS}updated'))
 
             title = title_node.text.strip() if title_node is not None and title_node.text else "Fără titlu"
-            raw_link = link_node.text.strip() if link_node is not None and link_node.text else (link_node.attrib.get('href', '#') if link_node is not None else '#')
-            link = normalize_url(raw_link)
+            link = normalize_url(_entry_link(item))
 
             description = desc_node.text if desc_node is not None and desc_node.text else ""
             clean_desc = html.unescape(re.sub(r'<[^<]+?>', '', description))[:300] + "..." if description else ""
