@@ -1070,6 +1070,49 @@ setInterval(() => {{ if (!document.getElementById('searchInput').value) location
             f.write(html_content)
         return fallback
 
+EXPORT_DIR = "out"
+EXPORT_MAX_ITEMS = 120   # compact (zeci de KB): îl citesc widget-urile de pe telefon/tabletă, nu e arhivă
+
+def build_json_export(categorized, generated_at=None):
+    """Export JSON compact pentru consumatori automați (widget-uri). Ordinea: vizate, critice, generale,
+    fiecare deja sortată după scor; maxim EXPORT_MAX_ITEMS articole în total."""
+    stamp = (generated_at or datetime.datetime.now(datetime.timezone.utc)).isoformat(timespec="seconds")
+    rows = []
+    for key, code in (('targeted', 't'), ('critical', 'c'), ('general', 'g')):
+        for art in categorized.get(key, []):
+            d_ = art.get('date')
+            rows.append({
+                "title": art['title'], "link": art['link'], "source": art['source'],
+                "date": d_.isoformat() if isinstance(d_, datetime.datetime) else None,
+                "score": art.get('risk_score', 0), "cat": code, "new": bool(art.get('is_new')),
+                "cves": list(art.get('iocs', {}).get('cves', []))[:3],
+            })
+    health = (LAST_CACHE or {}).get('feed_health', {}) if isinstance(LAST_CACHE, dict) else {}
+    counts = {"all": sum(len(v) for v in categorized.values()),
+              "targeted": len(categorized.get('targeted', [])),
+              "critical": len(categorized.get('critical', [])),
+              "general": len(categorized.get('general', []))}
+    payload = {"version": 1, "generated_at": stamp, "counts": counts,
+               "sources": {"ok": health.get('ok'), "total": health.get('total')},
+               "items": rows[:EXPORT_MAX_ITEMS]}
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
+
+def write_json_export(categorized, out_dir=EXPORT_DIR):
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "digest_latest.json")
+    fd, tmp = tempfile.mkstemp(dir=out_dir, suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
+            f.write(build_json_export(categorized))
+        os.replace(tmp, path)
+    except Exception:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
+    return path
+
 # ==========================================
 # 2) GENERATOR EMAIL MOBILE-BULLETPROOF
 # ==========================================
@@ -1435,6 +1478,10 @@ if __name__ == "__main__":
     categorized_data = fetch_and_filter()
     saved_path = build_web_dashboard(categorized_data)
     print(f"[+] Dashboard web generat cu succes la: {saved_path}")
+    try:
+        print(f"[+] Export JSON generat la: {write_json_export(categorized_data)}")
+    except Exception as e:  # exportul pentru widget-uri nu are voie să oprească digestul
+        print(f"[!] Export JSON eșuat: {type(e).__name__}: {e}")
 
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     now_ro = datetime.datetime.now(TZ_RO)
