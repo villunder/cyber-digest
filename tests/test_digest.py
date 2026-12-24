@@ -127,4 +127,15 @@ assert not d.should_send_email(c, ro(13)), "dispatch must not force email"
 p = d.build_web_dashboard(res3)
 html = open(p, encoding="utf-8").read()
 assert "surse active" in html and "location.reload" in html
+
+# titlul cardului: un singur link (fără <a> în <a>); CVE-ul din titlu are link spre NVD pe pastilă
+art = {"title": "Patch for CVE-2026-9999 <now>", "link": "https://ex.com/a", "description": "x", "source": "S", "date": now,
+       "is_new": False, "iocs": {"cves": ["CVE-2026-1", "CVE-2026-0001", "CVE-2026-0002", "CVE-2026-0003", "CVE-2026-9999"], "ips": []}}
+card = d.generate_cards_html([art], "general-card")
+title = card.split('<h3 class="card-title">')[1].split("</h3>")[0]
+assert title.count("<a ") == 1 and "&lt;now&gt;</a>" in title, title
+assert 'href="https://nvd.nist.gov/vuln/detail/CVE-2026-9999"' in card
+# nicio variabilă CSS folosită fără să fie definită
+import re
+assert not set(re.findall(r"var\((--[\w-]+)\)", html)) - set(re.findall(r"(--[\w-]+)\s*:", html))
 print("ALL TESTS PASSED")

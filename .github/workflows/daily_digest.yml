@@ -32,7 +32,7 @@ jobs:
   build-and-deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -40,10 +40,10 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Restore engine state (ETag cache, notified, last email)
-        uses: actions/cache@v6
+        uses: actions/cache/restore@v6
         with:
           path: security_engine_cache.json
-          key: engine-state-${{ github.run_id }}
+          key: engine-state-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             engine-state-
 
@@ -58,6 +58,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run Security Digest Engine
+        id: digest
         env:
           FORCE_REFRESH: ${{ inputs.force_refresh }}
           FORCE_EMAIL: ${{ inputs.send_email }}
@@ -68,6 +69,15 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # opțional; fără el, notificările push sunt dezactivate
         run: python digest.py
+
+      # Salvată imediat după digest, nu la sfârșitul jobului: dacă publicarea eșuează, rularea următoare
+      # știe totuși ce emailuri și notificări au plecat deja și nu le trimite din nou.
+      - name: Save engine state
+        if: always() && steps.digest.outcome != 'skipped'
+        uses: actions/cache/save@v6
+        with:
+          path: security_engine_cache.json
+          key: engine-state-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Daily state snapshot (keeps the repo active, durable copy of the state)
         run: |
@@ -95,4 +105,16 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      # GitHub răspunde uneori „No artifacts named github-pages” imediat după încărcare; o a doua încercare
+      # după o pauză. Dacă eșuează și ea, jobul eșuează.
+      - name: Wait before retrying the deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5

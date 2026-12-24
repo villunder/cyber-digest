@@ -754,11 +754,13 @@ def fetch_and_filter():
 RE_CVE = re.compile(r"CVE-\d{4}-\d{4,7}", re.IGNORECASE)
 
 def format_cve(text):
+    """Evidențiază CVE-urile din titlu. Fără link: titlul e deja un link, iar <a> în <a> este HTML invalid
+    (browserul închide linkul titlului la CVE). Linkurile spre NVD sunt pe pastilele CVE ale cardului."""
     if not text:
         return ""
     escaped_text = html.escape(text)
     return RE_CVE.sub(
-        lambda m: f'<a href="https://nvd.nist.gov/vuln/detail/{m.group(0)}" target="_blank" class="cve-badge">{m.group(0)}</a>',
+        lambda m: f'<span class="cve-badge">{m.group(0)}</span>',
         escaped_text
     )
 
@@ -774,7 +776,11 @@ def generate_cards_html(articles, category_class):
 
         ioc_html = ""
         if art['iocs']['cves'] or art['iocs']['ips']:
-            cve_spans = "".join([f'<span class="ioc-pill">CVE: {c}</span>' for c in art['iocs']['cves'][:3]])
+            # CVE-urile din titlu întâi: ele trebuie să aibă mereu link spre NVD
+            cves = sorted(art['iocs']['cves'], key=lambda c: c.upper() not in art['title'].upper())
+            cve_spans = "".join([
+                f'<a class="ioc-pill" href="https://nvd.nist.gov/vuln/detail/{c.upper()}" target="_blank" rel="noopener">CVE: {c}</a>'
+                for c in cves[:3]])
             ip_spans = "".join([f'<span class="ioc-pill">IP: {ip}</span>' for ip in art['iocs']['ips'][:2]])
             ioc_html = f'<div class="ioc-container">{cve_spans}{ip_spans}</div>'
 
@@ -947,7 +953,7 @@ def build_web_dashboard(categorized):
         .cve-badge {{ display: inline-block; font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: 0.8em; font-weight: 600; padding: 1px 8px; border-radius: 8px; text-decoration: none; color: var(--general); background: color-mix(in srgb, var(--general) 14%, transparent); }}
         .card-desc {{ color: var(--muted); font-size: 1.02rem; line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }}
         .ioc-container {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }}
-        .ioc-pill {{ font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: 0.8rem; font-weight: 600; color: var(--ioc); padding: 4px 10px; border-radius: 10px; background: color-mix(in srgb, var(--ioc) 12%, transparent); }}
+        .ioc-pill {{ text-decoration: none; font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: 0.8rem; font-weight: 600; color: var(--ioc); padding: 4px 10px; border-radius: 10px; background: color-mix(in srgb, var(--ioc) 12%, transparent); }}
         .no-data {{ grid-column: 1 / -1; text-align: center; padding: 64px 16px; font-size: 1.25rem; font-weight: 600; color: var(--muted); }}
 
         footer.sig {{ margin-top: clamp(32px, 5vw, 60px); padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; font-weight: 500; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }}
@@ -986,15 +992,15 @@ def build_web_dashboard(categorized):
             </div>
             <div class="stat-card targeted">
                 <div class="stat-label">Infrastructură Vizată</div>
-                <div class="stat-value" style="color: var(--accent-targeted);">{total_targeted}</div>
+                <div class="stat-value">{total_targeted}</div>
             </div>
             <div class="stat-card critical">
                 <div class="stat-label">Alerte Critice / Threat Intel</div>
-                <div class="stat-value" style="color: var(--accent-critical);">{total_critical}</div>
+                <div class="stat-value">{total_critical}</div>
             </div>
             <div class="stat-card general">
                 <div class="stat-label">Alerte Generale Vulnerabilități</div>
-                <div class="stat-value" style="color: var(--accent-general);">{total_general}</div>
+                <div class="stat-value">{total_general}</div>
             </div>
         </div>
         <div class="controls">
