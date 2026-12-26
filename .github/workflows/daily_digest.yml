@@ -90,10 +90,11 @@ jobs:
             git diff --staged --quiet || (git commit -m "chore: daily state snapshot [skip ci]" && git push) || echo "snapshot push skipped"
           fi
 
-      - name: Prepare site (publish only index.html)
+      - name: Prepare site (index.html + out/digest_latest.json for widgets)
         run: |
           mkdir -p _site
           cp index.html _site/index.html
+          if [ -d out ]; then cp -r out _site/out; fi
 
       - name: Setup Pages
         uses: actions/configure-pages@v6
